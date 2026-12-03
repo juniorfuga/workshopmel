@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop Mel</title>
+  <meta name="description" content="Workshop Mel: descrição curta do workshop para buscadores e redes sociais.">
+  <meta property="og:title" content="Workshop Mel">
+  <meta property="og:description" content="Descrição curta do workshop.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo__conteudo">
+      <a href="#inicio" class="logo">Workshop <span>Mel</span></a>
+      <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#aprender">O que você vai aprender</a>
+        <a href="#programacao">Programação</a>
+        <a href="#instrutor">Quem ensina</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#inscricao" class="botao botao--pequeno">Inscreva-se</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- INÍCIO -->
+    <section id="inicio" class="hero">
+      <div class="container hero__conteudo">
+        <p class="hero__selo">Vagas limitadas</p>
+        <h1>Título principal do workshop: a promessa em uma frase</h1>
+        <p class="hero__sub">Subtítulo explicando para quem é o workshop e o resultado que a pessoa vai sair tendo.</p>
+        <ul class="hero__info">
+          <li><strong>Data</strong> 00 de mês de 2027</li>
+          <li><strong>Horário</strong> 09h às 17h</li>
+          <li><strong>Local</strong> Cidade · Presencial</li>
+        </ul>
+        <div class="hero__acoes">
+          <a href="#inscricao" class="botao">Quero minha vaga</a>
+          <a href="#programacao" class="botao botao--contorno">Ver programação</a>
+        </div>
+        <p class="contador" data-data-evento="2027-03-01T09:00:00-03:00" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao">
+      <div class="container duas-colunas">
+        <div>
+          <h2>Sobre o workshop</h2>
+          <p>Explique aqui o problema que o workshop resolve e por que ele existe. Dois ou três parágrafos curtos funcionam melhor do que um texto longo.</p>
+          <p>Conte o formato: prático, com exercícios, material incluso, certificado, coffee break etc.</p>
+        </div>
+        <div class="cartao cartao--destaque">
+          <h3>Para quem é</h3>
+          <ul class="lista-check">
+            <li>Perfil de público 1</li>
+            <li>Perfil de público 2</li>
+            <li>Perfil de público 3</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE VAI APRENDER -->
+    <section id="aprender" class="secao secao--clara">
+      <div class="container">
+        <h2>O que você vai aprender</h2>
+        <div class="grade">
+          <article class="cartao">
+            <span class="cartao__numero">01</span>
+            <h3>Tema um</h3>
+            <p>Descrição curta do que a pessoa aprende neste tema.</p>
+          </article>
+          <article class="cartao">
+            <span class="cartao__numero">02</span>
+            <h3>Tema dois</h3>
+            <p>Descrição curta do que a pessoa aprende neste tema.</p>
+          </article>
+          <article class="cartao">
+            <span class="cartao__numero">03</span>
+            <h3>Tema três</h3>
+            <p>Descrição curta do que a pessoa aprende neste tema.</p>
+          </article>
+          <article class="cartao">
+            <span class="cartao__numero">04</span>
+            <h3>Tema quatro</h3>
+            <p>Descrição curta do que a pessoa aprende neste tema.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMAÇÃO -->
+    <section id="programacao" class="secao">
+      <div class="container">
+        <h2>Programação</h2>
+        <ol class="agenda">
+          <li><time>09:00</time><div><h3>Abertura e credenciamento</h3><p>Boas-vindas e apresentação.</p></div></li>
+          <li><time>09:30</time><div><h3>Módulo 1</h3><p>Conteúdo do primeiro módulo.</p></div></li>
+          <li><time>12:00</time><div><h3>Almoço</h3><p>Intervalo.</p></div></li>
+          <li><time>13:30</time><div><h3>Módulo 2 (prático)</h3><p>Exercícios guiados.</p></div></li>
+          <li><time>16:30</time><div><h3>Encerramento</h3><p>Perguntas, próximos passos e certificado.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- INSTRUTOR -->
+    <section id="instrutor" class="secao secao--clara">
+      <div class="container duas-colunas duas-colunas--centro">
+        <div class="foto-instrutor" role="img" aria-label="Foto de quem ministra o workshop">Foto</div>
+        <div>
+          <h2>Quem ensina</h2>
+          <h3>Nome de quem ministra</h3>
+          <p>Mini biografia: experiência, resultados, por que essa pessoa é a certa para ensinar o tema.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSCRIÇÃO -->
+    <section id="inscricao" class="secao secao--escura">
+      <div class="container inscricao">
+        <h2>Garanta sua vaga</h2>
+        <p class="inscricao__preco"><span>R$</span> 000<small>,00</small></p>
+        <p>ou em até 00x no cartão</p>
+        <ul class="lista-check lista-check--clara">
+          <li>Item incluso 1</li>
+          <li>Item incluso 2</li>
+          <li>Certificado de participação</li>
+        </ul>
+        <!-- Troque o href pelo link de inscrição (formulário, plataforma de pagamento ou WhatsApp) -->
+        <a href="#" class="botao botao--grande" target="_blank" rel="noopener">Fazer inscrição</a>
+      </div>
+    </section>
+
+    <!-- DÚVIDAS -->
+    <section id="duvidas" class="secao">
+      <div class="container estreito">
+        <h2>Dúvidas frequentes</h2>
+        <details>
+          <summary>Preciso ter conhecimento prévio?</summary>
+          <p>Resposta da pergunta.</p>
+        </details>
+        <details>
+          <summary>O workshop tem certificado?</summary>
+          <p>Resposta da pergunta.</p>
+        </details>
+        <details>
+          <summary>Posso cancelar minha inscrição?</summary>
+          <p>Resposta da pergunta (política de cancelamento e reembolso).</p>
+        </details>
+        <details>
+          <summary>Vai ter gravação?</summary>
+          <p>Resposta da pergunta.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__conteudo">
+      <p>© <span id="ano"></span> Workshop Mel. Todos os direitos reservados.</p>
+      <p><a href="#">Instagram</a> · <a href="#">WhatsApp</a> · <a href="#">E-mail</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
