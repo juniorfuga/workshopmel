@@ -1,0 +1,3175 @@
+{
+  "titulo": "Apresentação MEL",
+  "total": 290,
+  "proporcao": "16:9",
+  "larguraOriginal": 1920,
+  "alturaOriginal": 1080,
+  "sumario": [
+    {
+      "tipo": "modulo",
+      "slide": 1,
+      "titulo": "Módulo 1 · Fluxo de Documentos",
+      "subtitulo": "Abertura do módulo"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 3,
+      "capitulo": 1,
+      "titulo": "01. Organização do Fluxo de Documentos"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 5,
+      "capitulo": 2,
+      "titulo": "02. O Empresário-Gargalo"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 12,
+      "capitulo": 3,
+      "titulo": "03. A Origem do Contas a Pagar"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 26,
+      "capitulo": 4,
+      "titulo": "04. Impostos"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 29,
+      "capitulo": 5,
+      "titulo": "05. Saídas Não Operacionais"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 32,
+      "capitulo": 6,
+      "titulo": "06. Investimentos"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 36,
+      "capitulo": 7,
+      "titulo": "07. A Origem do Contas a Receber"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 39,
+      "capitulo": 8,
+      "titulo": "08. O Controle Diário dos Documentos"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 42,
+      "capitulo": null,
+      "titulo": "Resumo do Módulo 1 · Checklist"
+    },
+    {
+      "tipo": "modulo",
+      "slide": 43,
+      "titulo": "Módulo 2 · Financeiro",
+      "subtitulo": "Abertura do módulo"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 44,
+      "capitulo": 9,
+      "titulo": "09. DRE Gerencial"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 64,
+      "capitulo": 10,
+      "titulo": "10. Fluxo de Caixa"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 70,
+      "capitulo": 11,
+      "titulo": "11. Orçamento Financeiro"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 76,
+      "capitulo": 12,
+      "titulo": "12. Metas"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 83,
+      "capitulo": 13,
+      "titulo": "13. Conciliação de Cartão"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 85,
+      "capitulo": 14,
+      "titulo": "14. Sócios e Acionistas"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 117,
+      "capitulo": 15,
+      "titulo": "15. Marketing Pessoal do Empresário"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 119,
+      "capitulo": 16,
+      "titulo": "16. Formação do Preço de Venda"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 142,
+      "capitulo": 17,
+      "titulo": "17. Como Precificar Serviços"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 151,
+      "capitulo": 18,
+      "titulo": "18. Plano de Recuperação Financeira em 12 Passos"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 153,
+      "capitulo": 19,
+      "titulo": "19. Ponto de Equilíbrio"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 162,
+      "capitulo": null,
+      "titulo": "Resumo do Módulo 2 · Checklist"
+    },
+    {
+      "tipo": "modulo",
+      "slide": 163,
+      "titulo": "Módulo 3 · Estoque",
+      "subtitulo": "Abertura do módulo"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 164,
+      "capitulo": 20,
+      "titulo": "20. Filosofia 5S: Organização para Ganhar Eficiência"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 174,
+      "capitulo": 21,
+      "titulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 189,
+      "capitulo": null,
+      "titulo": "Resumo do Módulo 3 · Checklist"
+    },
+    {
+      "tipo": "modulo",
+      "slide": 190,
+      "titulo": "Módulo 4 · Compras",
+      "subtitulo": "Abertura do módulo"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 191,
+      "capitulo": 22,
+      "titulo": "22. Orçamentos de Compras"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 206,
+      "capitulo": null,
+      "titulo": "Resumo do Módulo 4 · Checklist"
+    },
+    {
+      "tipo": "modulo",
+      "slide": 207,
+      "titulo": "Módulo 5 · Vendas",
+      "subtitulo": "Abertura do módulo"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 208,
+      "capitulo": 23,
+      "titulo": "23. Vendas B2B: Gestão Comercial Inteligente"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 221,
+      "capitulo": 24,
+      "titulo": "24. Os 3 Pilares do Crescimento Comercial"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 225,
+      "capitulo": 25,
+      "titulo": "25. Gestão Comercial na Prática: Dois Cenários Reais"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 235,
+      "capitulo": 26,
+      "titulo": "26. Vendas Online: Marketplaces, Loja Virtual e Redes Sociais"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 243,
+      "capitulo": 27,
+      "titulo": "27. Estratégias e Ações para Aumentar as Vendas"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 253,
+      "capitulo": null,
+      "titulo": "Resumo do Módulo 5 · Checklist"
+    },
+    {
+      "tipo": "modulo",
+      "slide": 254,
+      "titulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "subtitulo": "Abertura do módulo"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 255,
+      "capitulo": 28,
+      "titulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 266,
+      "capitulo": 29,
+      "titulo": "29. Procedimentos de Trabalho e Organograma"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 278,
+      "capitulo": null,
+      "titulo": "Resumo do Módulo 6 · Checklist"
+    },
+    {
+      "tipo": "modulo",
+      "slide": 279,
+      "titulo": "Módulo 7 · Contabilidade para Empresários",
+      "subtitulo": "Abertura do módulo"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 280,
+      "capitulo": 30,
+      "titulo": "30. Contabilidade Não é Custo"
+    },
+    {
+      "tipo": "capitulo",
+      "slide": 290,
+      "capitulo": null,
+      "titulo": "Resumo do Módulo 7 · Checklist"
+    }
+  ],
+  "slides": [
+    {
+      "numero": 1,
+      "imagem": "slides/slide-001.webp",
+      "miniatura": "miniaturas/slide-001.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": null,
+      "titulo": "Módulo 1 Fluxo de Documentos",
+      "texto": "TREINAMENTO\nMódulo 1\nFluxo de Documentos\nUm guia prático, capítulo a capítulo, para\naplicar o método na rotina da empresa.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 2,
+      "imagem": "slides/slide-002.webp",
+      "miniatura": "miniaturas/slide-002.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": null,
+      "titulo": "01. Organização do 02. O Empresário Fluxo de Documentos Gargalo",
+      "texto": "01. Organização do 02. O Empresário\nFluxo de Documentos Gargalo\n03. Contas a Pagar 04. Impostos\n05. Saídas Não\n06. Investimentos\nOperacionais\n08. O Controle\n07. Contas a\nDiário dos\nReceber\nDocumentos",
+      "somenteImagem": false
+    },
+    {
+      "numero": 3,
+      "imagem": "slides/slide-003.webp",
+      "miniatura": "miniaturas/slide-003.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "01. Organização do Fluxo de Documentos",
+      "titulo": "Organização do Fluxo de Documentos “QUEM NÃO CONTROLA",
+      "texto": "CAPÍTULO 01\nOrganização do Fluxo de Documentos\n“QUEM NÃO CONTROLA\nOS PAGAMENTOS PAGA\nEM DUPLICIDADE; QUEM\nNÃO CONTROLA OS\nRECEBIMENTOS,\nSIMPLESMENTE NÃO\nRECEBE. ”",
+      "somenteImagem": false
+    },
+    {
+      "numero": 4,
+      "imagem": "slides/slide-004.webp",
+      "miniatura": "miniaturas/slide-004.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "01. Organização do Fluxo de Documentos",
+      "titulo": "Slide 4 · 01. Organização do Fluxo de Documentos",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 5,
+      "imagem": "slides/slide-005.webp",
+      "miniatura": "miniaturas/slide-005.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "02. O Empresário-Gargalo",
+      "titulo": "O Empresário-Gargalo EXISTE UM TESTE",
+      "texto": "CAPÍTULO 02\nO Empresário-Gargalo\nEXISTE UM TESTE\nSIMPLES PARA\nSABER SE VOCÊ É\nUM EMPRESÁRIO-\nGARGALO\nObserve quem resolve quando falta papel, café ou\nimpressora. Se a resposta é sempre “eu”, a empresa\ndepende de você para tudo.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 6,
+      "imagem": "slides/slide-006.webp",
+      "miniatura": "miniaturas/slide-006.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "02. O Empresário-Gargalo",
+      "titulo": "“O FINANCEIRO NÃO RESOLVE O PROBLEMA,",
+      "texto": "“O FINANCEIRO NÃO\nRESOLVE O PROBLEMA,\nELE REFLETE O\nPROBLEMA. ”",
+      "somenteImagem": false
+    },
+    {
+      "numero": 7,
+      "imagem": "slides/slide-007.webp",
+      "miniatura": "miniaturas/slide-007.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "02. O Empresário-Gargalo",
+      "titulo": "A solução prática é criar processos simples, como um fluxo de requisição",
+      "texto": "A solução prática é criar processos\nsimples, como um fluxo de requisição\nde compras com responsáveis e\ncritérios claros de aprovação.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 8,
+      "imagem": "slides/slide-008.webp",
+      "miniatura": "miniaturas/slide-008.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "02. O Empresário-Gargalo",
+      "titulo": "Slide 8 · 02. O Empresário-Gargalo",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 9,
+      "imagem": "slides/slide-009.webp",
+      "miniatura": "miniaturas/slide-009.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "02. O Empresário-Gargalo",
+      "titulo": "O CUSTO INVISÍVEL DO",
+      "texto": "O CUSTO\nINVISÍVEL DO\nEMPRESÁRIO\nOPERACIONAL\nO resultado é a estagnação do negócio .",
+      "somenteImagem": false
+    },
+    {
+      "numero": 10,
+      "imagem": "slides/slide-010.webp",
+      "miniatura": "miniaturas/slide-010.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "02. O Empresário-Gargalo",
+      "titulo": "O verdadeiro problema não é você!",
+      "texto": "O verdadeiro\nproblema não é você!\nO problema muitas vezes não está na equipe,\nmas na falta de estrutura e processos . Sem regras claras,\ntudo depende do empresário, gerando centralização e\ntravando o crescimento. Processos simples e bem\ndefinidos distribuem responsabilidades, reduzem decisões\nrepetitivas e devolvem tempo para o estratégico.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 11,
+      "imagem": "slides/slide-011.webp",
+      "miniatura": "miniaturas/slide-011.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "02. O Empresário-Gargalo",
+      "titulo": "“MAS EU QUERIA FALAR DE",
+      "texto": "“MAS EU QUERIA\nFALAR DE\nFINANCEIRO…”",
+      "somenteImagem": false
+    },
+    {
+      "numero": 12,
+      "imagem": "slides/slide-012.webp",
+      "miniatura": "miniaturas/slide-012.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "A Origem do Contas a Pagar O MAIOR RISCO NÃO ESTÁ",
+      "texto": "CAPÍTULO 03\nA Origem do Contas a Pagar\nO MAIOR RISCO NÃO ESTÁ\nNO FIXO, ESTÁ NO\nVARIÁVEL, PORQUE\nACONTECE EM ALTO\nVOLUME, TODOS OS DIAS.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 13,
+      "imagem": "slides/slide-013.webp",
+      "miniatura": "miniaturas/slide-013.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "Slide 13 · 03. A Origem do Contas a Pagar",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 14,
+      "imagem": "slides/slide-014.webp",
+      "miniatura": "miniaturas/slide-014.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "Slide 14 · 03. A Origem do Contas a Pagar",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 15,
+      "imagem": "slides/slide-015.webp",
+      "miniatura": "miniaturas/slide-015.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "Slide 15 · 03. A Origem do Contas a Pagar",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 16,
+      "imagem": "slides/slide-016.webp",
+      "miniatura": "miniaturas/slide-016.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "Slide 16 · 03. A Origem do Contas a Pagar",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 17,
+      "imagem": "slides/slide-017.webp",
+      "miniatura": "miniaturas/slide-017.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "Slide 17 · 03. A Origem do Contas a Pagar",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 18,
+      "imagem": "slides/slide-018.webp",
+      "miniatura": "miniaturas/slide-018.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "Slide 18 · 03. A Origem do Contas a Pagar",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 19,
+      "imagem": "slides/slide-019.webp",
+      "miniatura": "miniaturas/slide-019.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "GRANDE PARTE DOS PROBLEMAS",
+      "texto": "GRANDE PARTE\nDOS PROBLEMAS\nDE CAIXA NASCE\njustamente da falta de controle desses custos.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 20,
+      "imagem": "slides/slide-020.webp",
+      "miniatura": "miniaturas/slide-020.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "Slide 20 · 03. A Origem do Contas a Pagar",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 21,
+      "imagem": "slides/slide-021.webp",
+      "miniatura": "miniaturas/slide-021.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "O CONTAS A PAGAR DEVE DEPENDER DE",
+      "texto": "O CONTAS A PAGAR\nDEVE DEPENDER DE\nPROCESSOS, NÃO DE\nPESSOAS.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 22,
+      "imagem": "slides/slide-022.webp",
+      "miniatura": "miniaturas/slide-022.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "Slide 22 · 03. A Origem do Contas a Pagar",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 23,
+      "imagem": "slides/slide-023.webp",
+      "miniatura": "miniaturas/slide-023.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "O contas a pagar é o resultado de todo o",
+      "texto": "O contas a pagar é o\nresultado de todo o\nprocesso anterior.\nSe compras e aprovações não são estruturadas, o\nfinanceiro se torna caótico. Por isso, nenhum pagamento\ndeve ocorrer sem aprovação, pedido de compra, confirmação\nde recebimento e validação completa.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 24,
+      "imagem": "slides/slide-024.webp",
+      "miniatura": "miniaturas/slide-024.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "Slide 24 · 03. A Origem do Contas a Pagar",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 25,
+      "imagem": "slides/slide-025.webp",
+      "miniatura": "miniaturas/slide-025.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "03. A Origem do Contas a Pagar",
+      "titulo": "O PROBLEMA NÃO É FALTA DE",
+      "texto": "O PROBLEMA\nNÃO É FALTA DE\nFERRAMENTA,\nMAS DE PROCESSO\ne processo s bem definidos são essenciais para crescer com lucro.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 26,
+      "imagem": "slides/slide-026.webp",
+      "miniatura": "miniaturas/slide-026.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "04. Impostos",
+      "titulo": "Impostos O CUSTO INVISÍVEL QUE",
+      "texto": "CAPÍTULO 04\nImpostos\nO CUSTO INVISÍVEL QUE\nPODE DESTRUIR O LUCRO\nDA SUA EMPRESA\nImpostos são custos variáveis, mas a escolha do\nregime tributário por conveniência do contador pode\ncustar caro.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 27,
+      "imagem": "slides/slide-027.webp",
+      "miniatura": "miniaturas/slide-027.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "04. Impostos",
+      "titulo": "Slide 27 · 04. Impostos",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 28,
+      "imagem": "slides/slide-028.webp",
+      "miniatura": "miniaturas/slide-028.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "04. Impostos",
+      "titulo": "CFOP NA COMPRA CFOP NA VENDA 5102 5102",
+      "texto": "CFOP NA COMPRA CFOP NA VENDA\n5102 5102\n5101 5102\n5101 5405\n5405 5405\n5403 5405",
+      "somenteImagem": false
+    },
+    {
+      "numero": 29,
+      "imagem": "slides/slide-029.webp",
+      "miniatura": "miniaturas/slide-029.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "05. Saídas Não Operacionais",
+      "titulo": "Saídas Não Operacionais ANTECIPAR RECEBÍVEIS",
+      "texto": "CAPÍTULO 05\nSaídas Não Operacionais\nANTECIPAR RECEBÍVEIS\nALIVIA HOJE, MAS\nCOMPROMETE AS\nVENDAS FUTURAS.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 30,
+      "imagem": "slides/slide-030.webp",
+      "miniatura": "miniaturas/slide-030.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "05. Saídas Não Operacionais",
+      "titulo": "Slide 30 · 05. Saídas Não Operacionais",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 31,
+      "imagem": "slides/slide-031.webp",
+      "miniatura": "miniaturas/slide-031.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "05. Saídas Não Operacionais",
+      "titulo": "As saídas não operacionais quando mal planejadas, podem criar uma bola",
+      "texto": "As saídas não operacionais quando\nmal planejadas, podem criar uma bola\nde neve financeira, comprometendo o\nfaturamento futuro com juros e parcelas.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 32,
+      "imagem": "slides/slide-032.webp",
+      "miniatura": "miniaturas/slide-032.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "06. Investimentos",
+      "titulo": "Saídas Não Operacionais INVESTIMENTO É TODA",
+      "texto": "CAPÍTULO 06\nSaídas Não Operacionais\nINVESTIMENTO É TODA\nDESPESA ESTRATÉGICA\nCOM EXPECTATIVA REAL\nDE RETORNO",
+      "somenteImagem": false
+    },
+    {
+      "numero": 33,
+      "imagem": "slides/slide-033.webp",
+      "miniatura": "miniaturas/slide-033.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "06. Investimentos",
+      "titulo": "Slide 33 · 06. Investimentos",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 34,
+      "imagem": "slides/slide-034.webp",
+      "miniatura": "miniaturas/slide-034.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "06. Investimentos",
+      "titulo": "Slide 34 · 06. Investimentos",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 35,
+      "imagem": "slides/slide-035.webp",
+      "miniatura": "miniaturas/slide-035.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "06. Investimentos",
+      "titulo": "Slide 35 · 06. Investimentos",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 36,
+      "imagem": "slides/slide-036.webp",
+      "miniatura": "miniaturas/slide-036.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "07. A Origem do Contas a Receber",
+      "titulo": "A Origem do Contas a Receber O CONTAS A RECEBER É O",
+      "texto": "CAPÍTULO 07\nA Origem do Contas a Receber\nO CONTAS A RECEBER É O\nFIM DO PROCESSO, NÃO\nO COMEÇO.\nVender muito sem receber é caminho direto para o\ncolapso de caixa.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 37,
+      "imagem": "slides/slide-037.webp",
+      "miniatura": "miniaturas/slide-037.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "07. A Origem do Contas a Receber",
+      "titulo": "Slide 37 · 07. A Origem do Contas a Receber",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 38,
+      "imagem": "slides/slide-038.webp",
+      "miniatura": "miniaturas/slide-038.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "07. A Origem do Contas a Receber",
+      "titulo": "O Fluxo Natural da Receita Dentro da Empresa",
+      "texto": "O Fluxo Natural da Receita Dentro da Empresa",
+      "somenteImagem": false
+    },
+    {
+      "numero": 39,
+      "imagem": "slides/slide-039.webp",
+      "miniatura": "miniaturas/slide-039.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "08. O Controle Diário dos Documentos",
+      "titulo": "O Controle Diário dos Documentos TUDO AQUILO QUE PODE",
+      "texto": "CAPÍTULO 08\nO Controle Diário dos Documentos\nTUDO AQUILO QUE PODE\nSER DIGITAL, DEVE SER\nDIGITAL.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 40,
+      "imagem": "slides/slide-040.webp",
+      "miniatura": "miniaturas/slide-040.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "08. O Controle Diário dos Documentos",
+      "titulo": "09",
+      "texto": "09",
+      "somenteImagem": false
+    },
+    {
+      "numero": 41,
+      "imagem": "slides/slide-041.webp",
+      "miniatura": "miniaturas/slide-041.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "08. O Controle Diário dos Documentos",
+      "titulo": "Slide 41 · 08. O Controle Diário dos Documentos",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 42,
+      "imagem": "slides/slide-042.webp",
+      "miniatura": "miniaturas/slide-042.webp",
+      "modulo": "Módulo 1 · Fluxo de Documentos",
+      "capitulo": "Resumo do Módulo 1 · Checklist",
+      "titulo": "RESUMO DO MÓDULO 1 Checklist",
+      "texto": "RESUMO DO MÓDULO 1\nChecklist\nExiste um fluxo claro de requisição, aprovação e O empresário toma decisões estratégicas, ou\n01 02\npagamento, sem depender de uma pessoa só? ainda resolve tarefas operacionais o dia todo?\nO regime tributário foi escolhido por análise\nToda compra passa por orçamento, pedido,\n03 04 estratégica, e o CFOP de cada produto está\naprovação financeira e conferência de estoque?\ncorreto?\nAs saídas não operacionais (juros, empréstimos,\nAntes de investir, a empresa calcula o retorno\n05 distribuição de lucro) estão separadas da 06\nesperado e consulta a DRE Gerencial?\noperação?\nExiste análise de crédito antes de vender a\nCada documento tem um endereço fixo, com o\n07 prazo, e o prazo médio de recebimento é 08\nXML priorizado sobre a DANFE impressa?\nacompanhado?\nSe alguma resposta for “não”, esse é o próximo ponto a treinar com a equipe.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 43,
+      "imagem": "slides/slide-043.webp",
+      "miniatura": "miniaturas/slide-043.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": null,
+      "titulo": "Módulo 2 Financeiro",
+      "texto": "TREINAMENTO\nMódulo 2\nFinanceiro\nUm guia prático, capítulo a capítulo, para transformar\nnúmeros em decisões e decisões em sobrevivência e\nlucro.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 44,
+      "imagem": "slides/slide-044.webp",
+      "miniatura": "miniaturas/slide-044.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "DRE Gerencial A DRE GERENCIAL EXISTE",
+      "texto": "CAPÍTULO 09\nDRE Gerencial\nA DRE GERENCIAL EXISTE\nPARA REVELAR, COM\nCLAREZA, SE A EMPRESA\nESTÁ REALMENTE\nLUCRANDO",
+      "somenteImagem": false
+    },
+    {
+      "numero": 45,
+      "imagem": "slides/slide-045.webp",
+      "miniatura": "miniaturas/slide-045.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 45 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 46,
+      "imagem": "slides/slide-046.webp",
+      "miniatura": "miniaturas/slide-046.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "DRE DRE X",
+      "texto": "DRE DRE\nX\nCONTÁBIL GERENCIAL",
+      "somenteImagem": false
+    },
+    {
+      "numero": 47,
+      "imagem": "slides/slide-047.webp",
+      "miniatura": "miniaturas/slide-047.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Faturamento NÃO É LUCRO!",
+      "texto": "Faturamento\nNÃO É LUCRO!",
+      "somenteImagem": false
+    },
+    {
+      "numero": 48,
+      "imagem": "slides/slide-048.webp",
+      "miniatura": "miniaturas/slide-048.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 48 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 49,
+      "imagem": "slides/slide-049.webp",
+      "miniatura": "miniaturas/slide-049.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "REGIME DE CAIXA E REGIME DE",
+      "texto": "REGIME DE CAIXA\nE REGIME DE\nCOMPETÊNCIA",
+      "somenteImagem": false
+    },
+    {
+      "numero": 50,
+      "imagem": "slides/slide-050.webp",
+      "miniatura": "miniaturas/slide-050.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 50 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 51,
+      "imagem": "slides/slide-051.webp",
+      "miniatura": "miniaturas/slide-051.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 51 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 52,
+      "imagem": "slides/slide-052.webp",
+      "miniatura": "miniaturas/slide-052.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Qual Regime Utilizar? Para micro, pequenas e médias empresas, o Regime de Caixa",
+      "texto": "Qual Regime Utilizar?\nPara micro, pequenas e médias empresas, o Regime de Caixa\nna DRE Gerencial pode ser mais prático, pois acompanha o\ndinheiro que efetivamente entra e sai da empresa, facilitando a\nanálise da realidade financeira e do caixa.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 53,
+      "imagem": "slides/slide-053.webp",
+      "miniatura": "miniaturas/slide-053.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 53 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 54,
+      "imagem": "slides/slide-054.webp",
+      "miniatura": "miniaturas/slide-054.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 54 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 55,
+      "imagem": "slides/slide-055.webp",
+      "miniatura": "miniaturas/slide-055.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "A grande vantagem da DRE é mostrar exatamente onde o",
+      "texto": "A grande vantagem da DRE é\nmostrar exatamente onde o\ndinheiro está sendo consumido e\nonde está o problema financeiro.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 56,
+      "imagem": "slides/slide-056.webp",
+      "miniatura": "miniaturas/slide-056.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 56 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 57,
+      "imagem": "slides/slide-057.webp",
+      "miniatura": "miniaturas/slide-057.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 57 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 58,
+      "imagem": "slides/slide-058.webp",
+      "miniatura": "miniaturas/slide-058.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 58 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 59,
+      "imagem": "slides/slide-059.webp",
+      "miniatura": "miniaturas/slide-059.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 59 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 60,
+      "imagem": "slides/slide-060.webp",
+      "miniatura": "miniaturas/slide-060.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 60 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 61,
+      "imagem": "slides/slide-061.webp",
+      "miniatura": "miniaturas/slide-061.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 61 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 62,
+      "imagem": "slides/slide-062.webp",
+      "miniatura": "miniaturas/slide-062.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 62 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 63,
+      "imagem": "slides/slide-063.webp",
+      "miniatura": "miniaturas/slide-063.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "09. DRE Gerencial",
+      "titulo": "Slide 63 · 09. DRE Gerencial",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 64,
+      "imagem": "slides/slide-064.webp",
+      "miniatura": "miniaturas/slide-064.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "10. Fluxo de Caixa",
+      "titulo": "Fluxo de Caixa O FLUXO DE CAIXA NÃO",
+      "texto": "CAPÍTULO 10\nFluxo de Caixa\nO FLUXO DE CAIXA NÃO\nCONTROLA O PASSADO,\nPREVÊ O FUTURO",
+      "somenteImagem": false
+    },
+    {
+      "numero": 65,
+      "imagem": "slides/slide-065.webp",
+      "miniatura": "miniaturas/slide-065.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "10. Fluxo de Caixa",
+      "titulo": "Slide 65 · 10. Fluxo de Caixa",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 66,
+      "imagem": "slides/slide-066.webp",
+      "miniatura": "miniaturas/slide-066.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "10. Fluxo de Caixa",
+      "titulo": "“QUEM ANTECIPA OS PROBLEMAS GANHA TEMPO",
+      "texto": "“QUEM ANTECIPA OS\nPROBLEMAS GANHA TEMPO\nPARA TOMAR DECISÕES\nMELHORES. ”",
+      "somenteImagem": false
+    },
+    {
+      "numero": 67,
+      "imagem": "slides/slide-067.webp",
+      "miniatura": "miniaturas/slide-067.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "10. Fluxo de Caixa",
+      "titulo": "FLUXO DE CAIXA",
+      "texto": "FLUXO\nDE CAIXA\nO organiza a movimentação financeira da empresa por meio de cinco elementos principais:\nSaldo Inicial → Contas a Pagar → Contas a Receber → Saldo do Dia → Saldo Acumulado.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 68,
+      "imagem": "slides/slide-068.webp",
+      "miniatura": "miniaturas/slide-068.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "10. Fluxo de Caixa",
+      "titulo": "Exemplo de Fluxo de Caixa Saldo Inicial em Conta: R$ 20.000,00",
+      "texto": "Exemplo de Fluxo de Caixa\nSaldo Inicial em Conta: R$ 20.000,00",
+      "somenteImagem": false
+    },
+    {
+      "numero": 69,
+      "imagem": "slides/slide-069.webp",
+      "miniatura": "miniaturas/slide-069.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "10. Fluxo de Caixa",
+      "titulo": "\"GESTÃO ESTRATÉGICA",
+      "texto": "\"GESTÃO\nESTRATÉGICA\nSUPERA GESTÃO\nEMOCIONAL.\"",
+      "somenteImagem": false
+    },
+    {
+      "numero": 70,
+      "imagem": "slides/slide-070.webp",
+      "miniatura": "miniaturas/slide-070.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "11. Orçamento Financeiro",
+      "titulo": "Orçamento Financeiro SEM ORÇAMENTO, CADA",
+      "texto": "CAPÍTULO 11\nOrçamento Financeiro\nSEM ORÇAMENTO, CADA\nGASTO É DECIDIDO NO\nIMPULSO DO MOMENTO.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 71,
+      "imagem": "slides/slide-071.webp",
+      "miniatura": "miniaturas/slide-071.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "11. Orçamento Financeiro",
+      "titulo": "Slide 71 · 11. Orçamento Financeiro",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 72,
+      "imagem": "slides/slide-072.webp",
+      "miniatura": "miniaturas/slide-072.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "11. Orçamento Financeiro",
+      "titulo": "ORÇAMENTO FINANCEIRO",
+      "texto": "ORÇAMENTO\nFINANCEIRO\nDeve ser construído com base no histórico da empresa, começando pela análise da DRE Gerencial.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 73,
+      "imagem": "slides/slide-073.webp",
+      "miniatura": "miniaturas/slide-073.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "11. Orçamento Financeiro",
+      "titulo": "Slide 73 · 11. Orçamento Financeiro",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 74,
+      "imagem": "slides/slide-074.webp",
+      "miniatura": "miniaturas/slide-074.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "11. Orçamento Financeiro",
+      "titulo": "Slide 74 · 11. Orçamento Financeiro",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 75,
+      "imagem": "slides/slide-075.webp",
+      "miniatura": "miniaturas/slide-075.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "11. Orçamento Financeiro",
+      "titulo": "Slide 75 · 11. Orçamento Financeiro",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 76,
+      "imagem": "slides/slide-076.webp",
+      "miniatura": "miniaturas/slide-076.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "12. Metas",
+      "titulo": "Metas META SEM INDICADOR,",
+      "texto": "CAPÍTULO 12\nMetas\nMETA SEM INDICADOR,\nPRAZO E RESPONSÁVEL É\nAPENAS UMA BOA\nINTENÇÃO.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 77,
+      "imagem": "slides/slide-077.webp",
+      "miniatura": "miniaturas/slide-077.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "12. Metas",
+      "titulo": "Slide 77 · 12. Metas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 78,
+      "imagem": "slides/slide-078.webp",
+      "miniatura": "miniaturas/slide-078.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "12. Metas",
+      "titulo": "PDCA É um ciclo de melhoria contínua aplicado à gestão financeira:",
+      "texto": "PDCA\nÉ um ciclo de melhoria contínua aplicado à gestão financeira:",
+      "somenteImagem": false
+    },
+    {
+      "numero": 79,
+      "imagem": "slides/slide-079.webp",
+      "miniatura": "miniaturas/slide-079.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "12. Metas",
+      "titulo": "Slide 79 · 12. Metas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 80,
+      "imagem": "slides/slide-080.webp",
+      "miniatura": "miniaturas/slide-080.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "12. Metas",
+      "titulo": "Metas financeiras inteligentes devem buscar melhorar o resultado,",
+      "texto": "Metas financeiras inteligentes\ndevem buscar melhorar o resultado,\nnão apenas aumentar as vendas.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 81,
+      "imagem": "slides/slide-081.webp",
+      "miniatura": "miniaturas/slide-081.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "12. Metas",
+      "titulo": "O FOCO DEVE SER RENTABILIDADE E",
+      "texto": "O FOCO DEVE SER\nRENTABILIDADE E\nEFICIÊNCIA, NÃO\nAPENAS CRESCIMENTO.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 82,
+      "imagem": "slides/slide-082.webp",
+      "miniatura": "miniaturas/slide-082.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "12. Metas",
+      "titulo": "Slide 82 · 12. Metas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 83,
+      "imagem": "slides/slide-083.webp",
+      "miniatura": "miniaturas/slide-083.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "13. Conciliação de Cartão",
+      "titulo": "Conciliação de Cartão VENDER NÃO É O MESMO",
+      "texto": "CAPÍTULO 13\nConciliação de Cartão\nVENDER NÃO É O MESMO\nQUE RECEBER.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 84,
+      "imagem": "slides/slide-084.webp",
+      "miniatura": "miniaturas/slide-084.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "13. Conciliação de Cartão",
+      "titulo": "Slide 84 · 13. Conciliação de Cartão",
+      "texto": "CAPÍTULO 13",
+      "somenteImagem": false
+    },
+    {
+      "numero": 85,
+      "imagem": "slides/slide-085.webp",
+      "miniatura": "miniaturas/slide-085.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Sócios e Acionistas CUIDADO, OS SÓCIOS",
+      "texto": "CAPÍTULO 14\nSócios e Acionistas\nCUIDADO, OS SÓCIOS\nPODEM MATAR A\nEMPRESA",
+      "somenteImagem": false
+    },
+    {
+      "numero": 86,
+      "imagem": "slides/slide-086.webp",
+      "miniatura": "miniaturas/slide-086.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "APLIQUE HOJE Separe, por escrito, o pró-labore",
+      "texto": "CAPÍTULO 14\nAPLIQUE HOJE\nSepare, por escrito, o pró-labore\n(remuneração pelo trabalho) da\ndistribuição de lucro.\nDefina as alçadas de decisão entre\nos sócios antes que um conflito\nexija isso.\nCuide do clima interno e da\nimagem do empresário como\nparte da estratégia da empresa.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 87,
+      "imagem": "slides/slide-087.webp",
+      "miniatura": "miniaturas/slide-087.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "A diferença entre PRÓ-LABORE",
+      "texto": "A diferença entre\nPRÓ-LABORE\nE LUCRO",
+      "somenteImagem": false
+    },
+    {
+      "numero": 88,
+      "imagem": "slides/slide-088.webp",
+      "miniatura": "miniaturas/slide-088.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "“QUANDO OS SÓCIOS RETIRAM MAIS DO QUE A EMPRESA SUPORTA,",
+      "texto": "“QUANDO OS SÓCIOS RETIRAM MAIS\nDO QUE A EMPRESA SUPORTA,\nACABAM COMPROMETENDO O CAIXA\nE SUGANDO A SAÚDE FINANCEIRA\nDO PRÓPRIO NEGÓCIO. ”",
+      "somenteImagem": false
+    },
+    {
+      "numero": 89,
+      "imagem": "slides/slide-089.webp",
+      "miniatura": "miniaturas/slide-089.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 89 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 90,
+      "imagem": "slides/slide-090.webp",
+      "miniatura": "miniaturas/slide-090.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 90 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 91,
+      "imagem": "slides/slide-091.webp",
+      "miniatura": "miniaturas/slide-091.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 91 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 92,
+      "imagem": "slides/slide-092.webp",
+      "miniatura": "miniaturas/slide-092.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "“O PRÓ-LABORE DEVE RESPEITAR A CAPACIDADE FINANCEIRA DA",
+      "texto": "“O PRÓ-LABORE DEVE RESPEITAR\nA CAPACIDADE FINANCEIRA DA\nEMPRESA, EVITANDO RETIRADAS\nQUE ENFRAQUEÇAM O NEGÓCIO.”",
+      "somenteImagem": false
+    },
+    {
+      "numero": 93,
+      "imagem": "slides/slide-093.webp",
+      "miniatura": "miniaturas/slide-093.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 93 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 94,
+      "imagem": "slides/slide-094.webp",
+      "miniatura": "miniaturas/slide-094.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 94 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 95,
+      "imagem": "slides/slide-095.webp",
+      "miniatura": "miniaturas/slide-095.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "O Que São Alçadas de Decisão? Alçada de decisão é o limite de",
+      "texto": "O Que São Alçadas de Decisão?\nAlçada de decisão é o limite de\nautoridade de cada sócio para\ntomar decisões.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 96,
+      "imagem": "slides/slide-096.webp",
+      "miniatura": "miniaturas/slide-096.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "\"O EMPRESÁRIO NÃO ADMINISTRA",
+      "texto": "\"O EMPRESÁRIO\nNÃO ADMINISTRA\nAPENAS PROCESSOS,\nADMINISTRA PESSOAS\"",
+      "somenteImagem": false
+    },
+    {
+      "numero": 97,
+      "imagem": "slides/slide-097.webp",
+      "miniatura": "miniaturas/slide-097.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 97 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 98,
+      "imagem": "slides/slide-098.webp",
+      "miniatura": "miniaturas/slide-098.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 98 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 99,
+      "imagem": "slides/slide-099.webp",
+      "miniatura": "miniaturas/slide-099.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 99 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 100,
+      "imagem": "slides/slide-100.webp",
+      "miniatura": "miniaturas/slide-100.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 100 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 101,
+      "imagem": "slides/slide-101.webp",
+      "miniatura": "miniaturas/slide-101.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 101 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 102,
+      "imagem": "slides/slide-102.webp",
+      "miniatura": "miniaturas/slide-102.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 102 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 103,
+      "imagem": "slides/slide-103.webp",
+      "miniatura": "miniaturas/slide-103.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 103 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 104,
+      "imagem": "slides/slide-104.webp",
+      "miniatura": "miniaturas/slide-104.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "Slide 104 · 14. Sócios e Acionistas",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 105,
+      "imagem": "slides/slide-105.webp",
+      "miniatura": "miniaturas/slide-105.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "A EVOLUÇÃO DA EMPRESA ACOMPANHA A EVOLUÇÃO",
+      "texto": "A EVOLUÇÃO DA EMPRESA\nACOMPANHA A EVOLUÇÃO\nDO EMPRESÁRIO.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 106,
+      "imagem": "slides/slide-106.webp",
+      "miniatura": "miniaturas/slide-106.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "FAMÍLIA EMP RESA X",
+      "texto": "FAMÍLIA EMP RESA\nX",
+      "somenteImagem": false
+    },
+    {
+      "numero": 107,
+      "imagem": "slides/slide-107.webp",
+      "miniatura": "miniaturas/slide-107.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "\"EMPRESAS CRESCEM QUANDO O DONO DEIXA",
+      "texto": "\"EMPRESAS CRESCEM\nQUANDO O DONO DEIXA\nDE APENAS SOBREVIVER\nAO DIA A DIA E VOLTA A\nCONSTRUIR O FUTURO.\"",
+      "somenteImagem": false
+    },
+    {
+      "numero": 108,
+      "imagem": "slides/slide-108.webp",
+      "miniatura": "miniaturas/slide-108.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "MARKETING PESSOAL DO",
+      "texto": "MARKETING\nPESSOAL DO\nEMPRESÁRIO\nA sua empresa também é julgada pela sua imagem",
+      "somenteImagem": false
+    },
+    {
+      "numero": 109,
+      "imagem": "slides/slide-109.webp",
+      "miniatura": "miniaturas/slide-109.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "MARKETING PESSOAL DO",
+      "texto": "MARKETING\nPESSOAL DO\nEMPRESÁRIO\n1. Sua Comunicação Constrói ou Destrói Autoridade",
+      "somenteImagem": false
+    },
+    {
+      "numero": 110,
+      "imagem": "slides/slide-110.webp",
+      "miniatura": "miniaturas/slide-110.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "MARKETING PESSOAL DO",
+      "texto": "MARKETING\nPESSOAL DO\nEMPRESÁRIO\n2. O Mercado Percebe Organização",
+      "somenteImagem": false
+    },
+    {
+      "numero": 111,
+      "imagem": "slides/slide-111.webp",
+      "miniatura": "miniaturas/slide-111.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "MARKETING PESSOAL DO",
+      "texto": "MARKETING\nPESSOAL DO\nEMPRESÁRIO\n3. Aparência Profissional Também Comunica",
+      "somenteImagem": false
+    },
+    {
+      "numero": 112,
+      "imagem": "slides/slide-112.webp",
+      "miniatura": "miniaturas/slide-112.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "MARKETING PESSOAL DO",
+      "texto": "MARKETING\nPESSOAL DO\nEMPRESÁRIO\n4. O Seu Comportamento Cria Sua Marca",
+      "somenteImagem": false
+    },
+    {
+      "numero": 113,
+      "imagem": "slides/slide-113.webp",
+      "miniatura": "miniaturas/slide-113.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "MARKETING PESSOAL DO",
+      "texto": "MARKETING\nPESSOAL DO\nEMPRESÁRIO\n5. Sua Energia Influencia Toda a Empresa",
+      "somenteImagem": false
+    },
+    {
+      "numero": 114,
+      "imagem": "slides/slide-114.webp",
+      "miniatura": "miniaturas/slide-114.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "MARKETING PESSOAL DO",
+      "texto": "MARKETING\nPESSOAL DO\nEMPRESÁRIO\n6. Marketing Pessoal Também Existe no Digital",
+      "somenteImagem": false
+    },
+    {
+      "numero": 115,
+      "imagem": "slides/slide-115.webp",
+      "miniatura": "miniaturas/slide-115.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "MARKETING PESSOAL DO",
+      "texto": "MARKETING\nPESSOAL DO\nEMPRESÁRIO\n7. O Mercado Percebe Competência Antes Mesmo da Venda",
+      "somenteImagem": false
+    },
+    {
+      "numero": 116,
+      "imagem": "slides/slide-116.webp",
+      "miniatura": "miniaturas/slide-116.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "14. Sócios e Acionistas",
+      "titulo": "MARKETING PESSOAL DO",
+      "texto": "MARKETING\nPESSOAL DO\nEMPRESÁRIO\n8. Planejamento Pessoal do Empresário",
+      "somenteImagem": false
+    },
+    {
+      "numero": 117,
+      "imagem": "slides/slide-117.webp",
+      "miniatura": "miniaturas/slide-117.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "15. Marketing Pessoal do Empresário",
+      "titulo": "Marketing Pessoal do Empresário A SUA EMPRESA TAMBÉM",
+      "texto": "CAPÍTULO 15\nMarketing Pessoal do Empresário\nA SUA EMPRESA TAMBÉM\nÉ JULGADA PELA SUA\nIMAGEM",
+      "somenteImagem": false
+    },
+    {
+      "numero": 118,
+      "imagem": "slides/slide-118.webp",
+      "miniatura": "miniaturas/slide-118.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "15. Marketing Pessoal do Empresário",
+      "titulo": "APLIQUE HOJE",
+      "texto": "CAPÍTULO 15\nAPLIQUE HOJE",
+      "somenteImagem": false
+    },
+    {
+      "numero": 119,
+      "imagem": "slides/slide-119.webp",
+      "miniatura": "miniaturas/slide-119.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Formação do Preço de Venda PREÇO DE VENDA NÃO SE",
+      "texto": "CAPÍTULO 16\nFormação do Preço de Venda\nPREÇO DE VENDA NÃO SE\nCOPIA DO CONCORRENTE,\nSE CALCULA.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 120,
+      "imagem": "slides/slide-120.webp",
+      "miniatura": "miniaturas/slide-120.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 120 · 16. Formação do Preço de Venda",
+      "texto": "CAPÍTULO 16",
+      "somenteImagem": false
+    },
+    {
+      "numero": 121,
+      "imagem": "slides/slide-121.webp",
+      "miniatura": "miniaturas/slide-121.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 121 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 122,
+      "imagem": "slides/slide-122.webp",
+      "miniatura": "miniaturas/slide-122.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Exemplo:",
+      "texto": "Exemplo:",
+      "somenteImagem": false
+    },
+    {
+      "numero": 123,
+      "imagem": "slides/slide-123.webp",
+      "miniatura": "miniaturas/slide-123.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 123 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 124,
+      "imagem": "slides/slide-124.webp",
+      "miniatura": "miniaturas/slide-124.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 124 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 125,
+      "imagem": "slides/slide-125.webp",
+      "miniatura": "miniaturas/slide-125.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Exemplo de Cálculo do Custo do Produto:",
+      "texto": "Exemplo de Cálculo do Custo do Produto:",
+      "somenteImagem": false
+    },
+    {
+      "numero": 126,
+      "imagem": "slides/slide-126.webp",
+      "miniatura": "miniaturas/slide-126.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 126 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 127,
+      "imagem": "slides/slide-127.webp",
+      "miniatura": "miniaturas/slide-127.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 127 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 128,
+      "imagem": "slides/slide-128.webp",
+      "miniatura": "miniaturas/slide-128.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "O primeiro passo é identificar todas as despesas que a empresa possui mensalmente, independentemente de vender",
+      "texto": "O primeiro passo é identificar todas as despesas que a empresa possui mensalmente,\nindependentemente de vender ou não.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 129,
+      "imagem": "slides/slide-129.webp",
+      "miniatura": "miniaturas/slide-129.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 129 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 130,
+      "imagem": "slides/slide-130.webp",
+      "miniatura": "miniaturas/slide-130.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 130 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 131,
+      "imagem": "slides/slide-131.webp",
+      "miniatura": "miniaturas/slide-131.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 131 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 132,
+      "imagem": "slides/slide-132.webp",
+      "miniatura": "miniaturas/slide-132.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 132 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 133,
+      "imagem": "slides/slide-133.webp",
+      "miniatura": "miniaturas/slide-133.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 133 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 134,
+      "imagem": "slides/slide-134.webp",
+      "miniatura": "miniaturas/slide-134.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 134 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 135,
+      "imagem": "slides/slide-135.webp",
+      "miniatura": "miniaturas/slide-135.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 135 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 136,
+      "imagem": "slides/slide-136.webp",
+      "miniatura": "miniaturas/slide-136.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 136 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 137,
+      "imagem": "slides/slide-137.webp",
+      "miniatura": "miniaturas/slide-137.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 137 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 138,
+      "imagem": "slides/slide-138.webp",
+      "miniatura": "miniaturas/slide-138.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 138 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 139,
+      "imagem": "slides/slide-139.webp",
+      "miniatura": "miniaturas/slide-139.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 139 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 140,
+      "imagem": "slides/slide-140.webp",
+      "miniatura": "miniaturas/slide-140.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 140 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 141,
+      "imagem": "slides/slide-141.webp",
+      "miniatura": "miniaturas/slide-141.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "16. Formação do Preço de Venda",
+      "titulo": "Slide 141 · 16. Formação do Preço de Venda",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 142,
+      "imagem": "slides/slide-142.webp",
+      "miniatura": "miniaturas/slide-142.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "17. Como Precificar Serviços",
+      "titulo": "Como precificar serviços EM SERVIÇOS, O",
+      "texto": "CAPÍTULO 17\nComo precificar serviços\nEM SERVIÇOS, O\nPRODUTO REAL É A\nHORA, NÃO A PEÇA OU O\nMATERIAL.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 143,
+      "imagem": "slides/slide-143.webp",
+      "miniatura": "miniaturas/slide-143.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "17. Como Precificar Serviços",
+      "titulo": "Slide 143 · 17. Como Precificar Serviços",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 144,
+      "imagem": "slides/slide-144.webp",
+      "miniatura": "miniaturas/slide-144.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "17. Como Precificar Serviços",
+      "titulo": "Em empresas de prestação de serviços SEU PRODUTO",
+      "texto": "Em empresas de prestação de serviços\nSEU PRODUTO\nÉ A HORA!\nComo existe um limite de horas disponíveis por mês, é essencial calcular e precificar corretamente\ncada hora. Caso contrário, a empresa pode trabalhar muito e ainda assim lucrar pouco.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 145,
+      "imagem": "slides/slide-145.webp",
+      "miniatura": "miniaturas/slide-145.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "17. Como Precificar Serviços",
+      "titulo": "Slide 145 · 17. Como Precificar Serviços",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 146,
+      "imagem": "slides/slide-146.webp",
+      "miniatura": "miniaturas/slide-146.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "17. Como Precificar Serviços",
+      "titulo": "Slide 146 · 17. Como Precificar Serviços",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 147,
+      "imagem": "slides/slide-147.webp",
+      "miniatura": "miniaturas/slide-147.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "17. Como Precificar Serviços",
+      "titulo": "Slide 147 · 17. Como Precificar Serviços",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 148,
+      "imagem": "slides/slide-148.webp",
+      "miniatura": "miniaturas/slide-148.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "17. Como Precificar Serviços",
+      "titulo": "CUSTOS VARIÁVEIS",
+      "texto": "CUSTOS\nVARIÁVEIS\nDO SERVIÇO\nsão aqueles diretamente relacionados à execução de cada serviço,\ncomo produtos, materiais, EPIs, deslocamento, peças e comissões. .",
+      "somenteImagem": false
+    },
+    {
+      "numero": 149,
+      "imagem": "slides/slide-149.webp",
+      "miniatura": "miniaturas/slide-149.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "17. Como Precificar Serviços",
+      "titulo": "Slide 149 · 17. Como Precificar Serviços",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 150,
+      "imagem": "slides/slide-150.webp",
+      "miniatura": "miniaturas/slide-150.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "17. Como Precificar Serviços",
+      "titulo": "Slide 150 · 17. Como Precificar Serviços",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 151,
+      "imagem": "slides/slide-151.webp",
+      "miniatura": "miniaturas/slide-151.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "18. Plano de Recuperação Financeira em 12 Passos",
+      "titulo": "Plano de Recuperação Financeira em 12 Passos UMA EMPRESA NÃO SE",
+      "texto": "CAPÍTULO 18\nPlano de Recuperação Financeira em 12 Passos\nUMA EMPRESA NÃO SE\nRECUPERA COM\nVONTADE, SE RECUPERA\nCOM MÉTODO.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 152,
+      "imagem": "slides/slide-152.webp",
+      "miniatura": "miniaturas/slide-152.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "18. Plano de Recuperação Financeira em 12 Passos",
+      "titulo": "Slide 152 · 18. Plano de Recuperação Financeira em 12 Passos",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 153,
+      "imagem": "slides/slide-153.webp",
+      "miniatura": "miniaturas/slide-153.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "19. Ponto de Equilíbrio",
+      "titulo": "Ponto de Equilíbrio O NÚMERO QUE",
+      "texto": "CAPÍTULO 19\nPonto de Equilíbrio\nO NÚMERO QUE\nDECIDE A\nSOBREVIVÊNCIA",
+      "somenteImagem": false
+    },
+    {
+      "numero": 154,
+      "imagem": "slides/slide-154.webp",
+      "miniatura": "miniaturas/slide-154.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "19. Ponto de Equilíbrio",
+      "titulo": "Slide 154 · 19. Ponto de Equilíbrio",
+      "texto": "",
+      "somenteImagem": true
+    },
+    {
+      "numero": 155,
+      "imagem": "slides/slide-155.webp",
+      "miniatura": "miniaturas/slide-155.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "19. Ponto de Equilíbrio",
+      "titulo": "\"FATURAR O MESMO VALOR DAS DESPESAS",
+      "texto": "\"FATURAR O MESMO\nVALOR DAS DESPESAS\nNÃO SIGNIFICA ATINGIR\nO PONTO DE EQUILÍBRIO\"",
+      "somenteImagem": false
+    },
+    {
+      "numero": 156,
+      "imagem": "slides/slide-156.webp",
+      "miniatura": "miniaturas/slide-156.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "19. Ponto de Equilíbrio",
+      "titulo": "A Margem de Contribuição É o que sobra das vendas depois de pagar os custos variáveis.",
+      "texto": "A Margem de Contribuição\nÉ o que sobra das vendas depois de pagar os custos variáveis.\nIndicador Valor\nFaturamento R$ 200.000\n(−) Custos variáveis R$ 120.000\nMargem de contribuição R $ 80.000",
+      "somenteImagem": false
+    },
+    {
+      "numero": 157,
+      "imagem": "slides/slide-157.webp",
+      "miniatura": "miniaturas/slide-157.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "19. Ponto de Equilíbrio",
+      "titulo": "Percentual da Margem de Contribuição",
+      "texto": "Percentual da Margem de\nContribuição\nMostra quanto de cada real vendido sobra para pagar as\ndespesas fixas.\n%MC = Margem de Contribuição ÷ Receitas\nAplicando:\n80.000 ÷ 200.000 = 40%\n40% do faturamento fica para cobrir despesas fixas,\ninvestimentos, empréstimos e gerar lucro.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 158,
+      "imagem": "slides/slide-158.webp",
+      "miniatura": "miniaturas/slide-158.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "19. Ponto de Equilíbrio",
+      "titulo": "A Fórmula do Ponto de Equilíbrio É o faturamento mínimo para a empresa não ter prejuízo.",
+      "texto": "A Fórmula do Ponto de Equilíbrio\nÉ o faturamento mínimo para a empresa não ter prejuízo.\nPonto de Equilíbrio = Gastos Fixos ÷ %MC\nAplicando:\n60.000 ÷ 40% = R $ 150.000\nAbaixo de R$ 150.000 de faturamento, a empresa tem prejuízo.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 159,
+      "imagem": "slides/slide-159.webp",
+      "miniatura": "miniaturas/slide-159.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "19. Ponto de Equilíbrio",
+      "titulo": "A PERGUNTA CORRETA NÃO É “QUANTO ISSO CUSTA?”, MAS",
+      "texto": "A PERGUNTA CORRETA NÃO É\n“QUANTO ISSO CUSTA?”, MAS\n“QUANTO PRECISO FATURAR A MAIS\nPARA ESSE INVESTIMENTO SE\nPAGAR?”",
+      "somenteImagem": false
+    },
+    {
+      "numero": 160,
+      "imagem": "slides/slide-160.webp",
+      "miniatura": "miniaturas/slide-160.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "19. Ponto de Equilíbrio",
+      "titulo": "Exemplo Prático Antes de investir, descubra quanto precisa vender a mais.",
+      "texto": "Exemplo Prático\nAntes de investir, descubra quanto precisa vender a mais.\nFaturamento Adicional = Investimento ÷ %MC\nAplicando:\nR $ 5.000 ÷ 25% = R $ 20.000\nO investimento em marketing só se paga com pelo menos R$\n20.000 de faturamento adicional.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 161,
+      "imagem": "slides/slide-161.webp",
+      "miniatura": "miniaturas/slide-161.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "19. Ponto de Equilíbrio",
+      "titulo": "Ponto de Equilíbrio Econômico É o faturamento necessário para atingir a meta de lucro.",
+      "texto": "Ponto de Equilíbrio Econômico\nÉ o faturamento necessário para atingir a meta de lucro.\nPE Econômico = Despesas Totais ÷ (%MC − % Meta de Lucro)\nAplicando:\nR $ 100.000 ÷ (45% − 20%) = R $ 400.000\nPara ter 20% de lucro, a empresa precisa faturar R$ 400.000.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 162,
+      "imagem": "slides/slide-162.webp",
+      "miniatura": "miniaturas/slide-162.webp",
+      "modulo": "Módulo 2 · Financeiro",
+      "capitulo": "Resumo do Módulo 2 · Checklist",
+      "titulo": "RESUMO DO MÓDULO 2 Checklist",
+      "texto": "RESUMO DO MÓDULO 2\nChecklist\nCada categoria de despesa tem\nA empresa monta a DRE Existe uma projeção de fluxo de\num orçamento definido,\n09 Gerencial todo mês e sabe se 10 caixa que revela o ponto de 11\ncomparado mês a mês com o\nestá lucrando de verdade? quebra antes que ele aconteça?\nrealizado?\nPró-labore, distribuição de lucro\nAs metas têm indicador, prazo e O valor vendido no cartão é\ne alçadas de decisão estão\n12 responsável, e passam pelo ciclo 13 conferido toda semana com o 14\ndefinidos por escrito entre os\nPDCA? valor recebido na conta?\nsócios?\nA presença digital do\nO preço de venda é calculado Em serviços, o preço considera\nempresário passa confiança, e as\n15 16 pela Taxa de Marcação, e não 17 as horas vendáveis e o custo fixo\npropostas têm material\ncopiado do concorrente? por hora, não só o material?\norganizado?\nExiste um plano estruturado e O ponto de equilíbrio é\nseguido em ordem para conhecido e usado antes de\n18 19\nreorganizar as finanças em qualquer decisão de\ncrise? investimento?\nSe alguma resposta for “não”, esse é o próximo ponto a treinar com a equipe.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 163,
+      "imagem": "slides/slide-163.webp",
+      "miniatura": "miniaturas/slide-163.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": null,
+      "titulo": "Módulo 3 Estoque",
+      "texto": "TREINAMENTO\nMódulo 3\nEstoque\nUm guia prático, capítulo a capítulo, para transformar\nestoque parado em organização, controle e capital de\ngiro.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 164,
+      "imagem": "slides/slide-164.webp",
+      "miniatura": "miniaturas/slide-164.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "20. Filosofia 5S: Organização para Ganhar Eficiência",
+      "titulo": "Filosofia 5S: Organização para Ganhar Eficiência O 5S NÃO É FAXINA: É",
+      "texto": "CAPÍTULO 20\nFilosofia 5S: Organização para Ganhar Eficiência\nO 5S NÃO É FAXINA: É\nGESTÃO.\nSó funciona quando é repetido, cobrado e ajustado\naté virar rotina.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 165,
+      "imagem": "slides/slide-165.webp",
+      "miniatura": "miniaturas/slide-165.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "20. Filosofia 5S: Organização para Ganhar Eficiência",
+      "titulo": "De onde vem o 5S? A metodologia nasceu no Japão para melhorar",
+      "texto": "De onde vem o 5S?\nA metodologia nasceu no Japão para melhorar\norganização, limpeza, produtividade e qualidade.\nSeus cinco sensos criam um ambiente mais seguro,\neficiente e com menos desperdício.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 166,
+      "imagem": "slides/slide-166.webp",
+      "miniatura": "miniaturas/slide-166.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "20. Filosofia 5S: Organização para Ganhar Eficiência",
+      "titulo": "APLIQUE HOJE Escolha uma área piloto (estoque, oficina,",
+      "texto": "CAPÍTULO 20\nAPLIQUE HOJE\nEscolha uma área piloto (estoque, oficina,\nfinanceiro) e tire fotos do “antes”.\nSepare tudo em três grupos: manter,\ndescartar e avaliar depois. Defina um lugar\nfixo para o que ficar.\nFaça auditorias semanais com nota de 0 a 5\npara cada senso.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 167,
+      "imagem": "slides/slide-167.webp",
+      "miniatura": "miniaturas/slide-167.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "20. Filosofia 5S: Organização para Ganhar Eficiência",
+      "titulo": "OS 5 SENSOS DA ORGANIZAÇÃO",
+      "texto": "OS 5 SENSOS DA\nORGANIZAÇÃO\nUtilização · Organização · Limpeza · Padronização · Disciplina",
+      "somenteImagem": false
+    },
+    {
+      "numero": 168,
+      "imagem": "slides/slide-168.webp",
+      "miniatura": "miniaturas/slide-168.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "20. Filosofia 5S: Organização para Ganhar Eficiência",
+      "titulo": "Os 5 Sensos Seiri · Utilização",
+      "texto": "Os 5 Sensos\nSeiri · Utilização\n1\nSeparar o realmente necessário do que só ocupa\nespaço: documentos inúteis, ferramentas\nquebradas, materiais vencidos.\n“Isso é realmente necessário para o trabalho?”\nSeiton · Organização\n2\nCada coisa no seu lugar, com itens identificados e o\nque é mais usado sempre à mão.\n“Qualquer pessoa encontraria isso rápido?”",
+      "somenteImagem": false
+    },
+    {
+      "numero": 169,
+      "imagem": "slides/slide-169.webp",
+      "miniatura": "miniaturas/slide-169.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "20. Filosofia 5S: Organização para Ganhar Eficiência",
+      "titulo": "Os 5 Sensos 3 4 5",
+      "texto": "Os 5 Sensos\n3 4 5\nSeiso · Limpeza Seiketsu · Shitsuke · Disciplina\nPadronização\nLimpeza é prevenção: Transformar a\nfacilita enxergar Criar padrões para organização em hábito,\nproblemas e reduz manter a organização: com auditorias,\ndesperdícios, acidentes e checklists, responsáveis, treinamento e melhoria\nretrabalho. rotinas e regras visuais. contínua.\n“O ambiente está limpo o “Existe um padrão claro?” “A equipe mantém o\nsuficiente?” padrão sem o dono\nolhando?”",
+      "somenteImagem": false
+    },
+    {
+      "numero": 170,
+      "imagem": "slides/slide-170.webp",
+      "miniatura": "miniaturas/slide-170.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "20. Filosofia 5S: Organização para Ganhar Eficiência",
+      "titulo": "COMO IMPLANTAR O 5S EM 10 PASSOS",
+      "texto": "COMO IMPLANTAR O 5S EM\n10 PASSOS\nNão tente organizar tudo de uma vez. Comece pela área que mais gera problemas.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 171,
+      "imagem": "slides/slide-171.webp",
+      "miniatura": "miniaturas/slide-171.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "20. Filosofia 5S: Organização para Ganhar Eficiência",
+      "titulo": "Passos 1 a 4 Escolha uma área piloto Tire fotos do antes",
+      "texto": "Passos 1 a 4\nEscolha uma área piloto Tire fotos do antes\n1 2\nComece onde a desorganização Registre o cenário atual para\nmais atrapalha: estoque, mostrar a evolução à equipe.\nfinanceiro, oficina ou recepção.\nSepare o necessário Defina um lugar para cada\n3 4\ncoisa\nTrês grupos: manter, descartar e\navaliar depois. Retire o que está Organize por frequência de uso,\nquebrado, vencido ou duplicado. categoria e função.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 172,
+      "imagem": "slides/slide-172.webp",
+      "miniatura": "miniaturas/slide-172.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "20. Filosofia 5S: Organização para Ganhar Eficiência",
+      "titulo": "Passos 5 a 7 Identifique tudo",
+      "texto": "Passos 5 a 7\nIdentifique tudo\n5\nEtiquetas, cores, caixas e placas para ninguém\ndepender de ninguém para achar algo.\nCrie uma rotina de limpeza\n6\nDefina o que, quem, quando e como conferir. Sem\nresponsável, vira promessa.\nCrie checklists simples\n7\nEx.: na oficina, bancada limpa, ferramentas no\nlugar, lixo retirado.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 173,
+      "imagem": "slides/slide-173.webp",
+      "miniatura": "miniaturas/slide-173.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "20. Filosofia 5S: Organização para Ganhar Eficiência",
+      "titulo": "Passos 8 a 10 Treine a equipe",
+      "texto": "Passos 8 a 10\nTreine a equipe\n8\nExplique o porquê: menos retrabalho, melhor\natendimento e mais lucro.\nFaça auditorias periódicas\n9\nNota de 0 a 5 por senso, toda semana. Abaixo do\npadrão, ação corretiva.\nTransforme em cultura\n10\nRepetir, cobrar, corrigir e melhorar até virar rotina\nda empresa.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 174,
+      "imagem": "slides/slide-174.webp",
+      "miniatura": "miniaturas/slide-174.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "Gestão de Estoque: Mínimo, Máximo e Giro ESTOQUE PARADO É",
+      "texto": "CAPÍTULO 21\nGestão de Estoque: Mínimo, Máximo e Giro\nESTOQUE PARADO É\nCAPITAL DE GIRO\nPARADO.\nEstoque em excesso pode “engolir” o caixa da\nempresa.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 175,
+      "imagem": "slides/slide-175.webp",
+      "miniatura": "miniaturas/slide-175.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "Estoque também é dinheiro",
+      "texto": "Estoque também é\ndinheiro\nMuitas empresas sabem de cor o saldo do banco, mas\nnão sabem quanto vale o próprio estoque. O controle\nde mínimo e máximo diz quando e quanto comprar. O\ngiro mostra a velocidade com que o produto volta a ser\ndinheiro.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 176,
+      "imagem": "slides/slide-176.webp",
+      "miniatura": "miniaturas/slide-176.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "APLIQUE HOJE Calcule o estoque mínimo: média diária de",
+      "texto": "CAPÍTULO 21\nAPLIQUE HOJE\nCalcule o estoque mínimo: média diária de\nvendas × prazo de entrega.\nDefina o estoque máximo pelo espaço,\ncapital de giro e validade. Compre só até ele.\nCalcule o giro todo mês e aja sobre os\nprodutos que giram pouco.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 177,
+      "imagem": "slides/slide-177.webp",
+      "miniatura": "miniaturas/slide-177.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "O ESTOQUE PODE ESTAR CONSUMINDO SEU CAPITAL",
+      "texto": "O ESTOQUE PODE ESTAR\nCONSUMINDO SEU CAPITAL\nDE GIRO\nMuitas vezes a falta de caixa está no estoque\nparado. Produto sem giro é dinheiro que não\nvolta.\nExemplo: de R$ 300 mil em estoque, R$ 120 mil\nsem giro são R$ 120 mil presos, enquanto a\nempresa paga juros de empréstimo.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 178,
+      "imagem": "slides/slide-178.webp",
+      "miniatura": "miniaturas/slide-178.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "Do prejuízo invisível ao controle Desorganização Primeiro passo: Depois vem o",
+      "texto": "Do prejuízo invisível ao controle\nDesorganização Primeiro passo: Depois vem o\ngera prejuízo organizar controle\ninvisível\nAntes de sistemas Registre toda\nPerdas, desvios, complexos, aplique o 5S: movimentação: entradas,\nvencimentos e compras elimine o desnecessário, saídas, transferências e\nduplicadas só aparecem identifique produtos e perdas. Sem isso, o\nquando falta dinheiro ou defina locais. estoque vira palpite.\no inventário não fecha.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 179,
+      "imagem": "slides/slide-179.webp",
+      "miniatura": "miniaturas/slide-179.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "O ESTOQUE PRECISA TRABALHAR PARA A",
+      "texto": "O ESTOQUE PRECISA\nTRABALHAR PARA A\nEMPRESA, NÃO CONTRA ELA.\nControle de estoque mínimo e máximo",
+      "somenteImagem": false
+    },
+    {
+      "numero": 180,
+      "imagem": "slides/slide-180.webp",
+      "miniatura": "miniaturas/slide-180.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "Mínimo e Máximo Quando e quanto comprar",
+      "texto": "Mínimo e Máximo\nQuando e quanto comprar\nO controle evita falta e excesso ao mesmo tempo.\nComprar de menos\nCausa falta, atraso e perda de clientes.\nComprar demais\nPrende capital de giro e aumenta perdas e\nvencimentos.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 181,
+      "imagem": "slides/slide-181.webp",
+      "miniatura": "miniaturas/slide-181.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "Estoque Mínimo: Como Calcular? Média diária: 300 unidades ÷ 22 dias = 13,63/dia. Prazo de",
+      "texto": "Estoque Mínimo: Como Calcular?\nMédia diária: 300 unidades ÷ 22 dias = 13,63/dia. Prazo de\nentrega: 15 dias úteis.\nEstoque Mínimo = Média Diária × Prazo de Entrega\nAplicando:\n13,63 × 15 ≈ 205 unidades\nAo chegar em 205 unidades, é hora de fazer um novo pedido.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 182,
+      "imagem": "slides/slide-182.webp",
+      "miniatura": "miniaturas/slide-182.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "ESTOQUE MÁXIMO É o quanto a empresa pode manter sem",
+      "texto": "ESTOQUE MÁXIMO\nÉ o quanto a empresa pode manter sem\ncomprometer o capital de giro. Estoque demais\natrasa fornecedores, salários e impostos.\nExemplo: R$ 500 mil em estoque e só R$ 20 mil\nno banco. O estoque “engoliu” o caixa.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 183,
+      "imagem": "slides/slide-183.webp",
+      "miniatura": "miniaturas/slide-183.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "Como Calcular o Estoque Máximo Defina os dias de estoque conforme a capacidade financeira e",
+      "texto": "Como Calcular o Estoque Máximo\nDefina os dias de estoque conforme a capacidade financeira e\noperacional.\nEstoque Máximo = Média Diária × Dias de Estoque\nAplicando:\n13,63 × 30 ≈ 410 unidades\nO estoque máximo é de 410 unidades.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 184,
+      "imagem": "slides/slide-184.webp",
+      "miniatura": "miniaturas/slide-184.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "Solicitação de Compra Chegou no mínimo? Compre a diferença até o máximo.",
+      "texto": "Solicitação de Compra\nChegou no mínimo? Compre a diferença até o máximo.\nQuantidade de Compra = Estoque Máximo − Estoque Atual\nAplicando:\n410 − 150 = 260 unidades\nA empresa compra 260 unidades e volta ao nível planejado.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 185,
+      "imagem": "slides/slide-185.webp",
+      "miniatura": "miniaturas/slide-185.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "Giro de Estoque O que é",
+      "texto": "Giro de Estoque\nO que é\nMede a velocidade com que os produtos entram e\nsaem. Mostra o que vende rápido e o que está\nparado.\nO que o relatório considera\nSaldo inicial · Entradas · Saídas · Saldo final · Giro\ndo período",
+      "somenteImagem": false
+    },
+    {
+      "numero": 186,
+      "imagem": "slides/slide-186.webp",
+      "miniatura": "miniaturas/slide-186.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "Como Calcular o Giro de Estoque Primeiro ache o estoque médio, depois divida as saídas por ele.",
+      "texto": "Como Calcular o Giro de Estoque\nPrimeiro ache o estoque médio, depois divida as saídas por ele.\nGiro = Saídas ÷ ((Saldo Inicial + Saldo Final) ÷ 2)\nQuanto maior o giro, mais rápido o dinheiro volta para o caixa.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 187,
+      "imagem": "slides/slide-187.webp",
+      "miniatura": "miniaturas/slide-187.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "Exemplo Prático Indicador Quantidade",
+      "texto": "Exemplo Prático\nIndicador Quantidade\nSaldo inicial 100 unidades\nEntradas 200 unidades\nSaídas 240 unidades\nSaldo final 60 unidades\nEstoque médio = (100 + 60) ÷ 2 = 80\nGiro = 240 ÷ 80 = 3 vezes no período",
+      "somenteImagem": false
+    },
+    {
+      "numero": 188,
+      "imagem": "slides/slide-188.webp",
+      "miniatura": "miniaturas/slide-188.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "21. Gestão de Estoque: Mínimo, Máximo e Giro",
+      "titulo": "Como Interpretar o Giro Giro alto Giro baixo O erro comum",
+      "texto": "Como Interpretar o Giro\nGiro alto Giro baixo O erro comum\nBoa saída, pouco capital Excesso de compra, Comprar demais por\nparado e reposição baixa demanda ou desconto ou frete barato\nfrequente. produto obsoleto. e deixar o dinheiro\nparado.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 189,
+      "imagem": "slides/slide-189.webp",
+      "miniatura": "miniaturas/slide-189.webp",
+      "modulo": "Módulo 3 · Estoque",
+      "capitulo": "Resumo do Módulo 3 · Checklist",
+      "titulo": "RESUMO DO MÓDULO 3 Checklist",
+      "texto": "RESUMO DO MÓDULO 3\nChecklist\n20 Existe uma área organizada pelo 5S, com auditorias e nota para cada senso?\nA empresa sabe quanto vale seu estoque e calcula o mínimo e o máximo de cada\n21\nproduto?\nSe alguma resposta for “não”, esse é o próximo ponto a treinar com a equipe.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 190,
+      "imagem": "slides/slide-190.webp",
+      "miniatura": "miniaturas/slide-190.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": null,
+      "titulo": "Módulo 4 Compras",
+      "texto": "TREINAMENTO\nMódulo 4\nCompras\nUm guia prático, para transformar a compra em\ndecisão estratégica e o custo, em lucro.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 191,
+      "imagem": "slides/slide-191.webp",
+      "miniatura": "miniaturas/slide-191.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "Orçamentos de Compras O MENOR PREÇO NEM",
+      "texto": "CAPÍTULO 22\nOrçamentos de Compras\nO MENOR PREÇO NEM\nSEMPRE É A MELHOR\nCOMPRA.\nFrete, impostos e prazos também definem o custo\nreal.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 192,
+      "imagem": "slides/slide-192.webp",
+      "miniatura": "miniaturas/slide-192.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "Comprar bem é lucrar mais O valor da compra define o custo do produto, e o custo",
+      "texto": "Comprar bem é lucrar mais\nO valor da compra define o custo do produto, e o custo\ndefine o lucro. Economizar alguns reais na compra\naumenta a margem sem precisar vender mais.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 193,
+      "imagem": "slides/slide-193.webp",
+      "miniatura": "miniaturas/slide-193.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "APLIQUE HOJE Nomeie um responsável pelas compras com",
+      "texto": "CAPÍTULO 22\nAPLIQUE HOJE\nNomeie um responsável pelas compras com\nrotina de pesquisa e negociação.\nCompare fornecedores pelo custo total:\npreço, frete, impostos e prazos.\nConverse com o contador com frequência:\nregime tributário e Reforma mudam o custo\nreal.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 194,
+      "imagem": "slides/slide-194.webp",
+      "miniatura": "miniaturas/slide-194.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "Como Comparar Fornecedores O menor preço nem sempre é a melhor compra. Compare sempre:",
+      "texto": "Como Comparar Fornecedores\nO menor preço nem sempre é a melhor compra. Compare sempre:\nValor à vista e a Frete IPI e ICMS\nprazo\nPrazo de entrega Prazo de pagamento Créditos fiscais",
+      "somenteImagem": false
+    },
+    {
+      "numero": 195,
+      "imagem": "slides/slide-195.webp",
+      "miniatura": "miniaturas/slide-195.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "O OBJETIVO NÃO É COMPRAR MAIS BARATO, MAS",
+      "texto": "O OBJETIVO NÃO É COMPRAR\nMAIS BARATO, MAS\nCOMPRAR MELHOR.\nCom a Reforma Tributária, as regras mudam. Atualize a análise com o contador.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 196,
+      "imagem": "slides/slide-196.webp",
+      "miniatura": "miniaturas/slide-196.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "REGIME TRIBUTÁRIO IMPOSTOS TAMBÉM ENTRAM",
+      "texto": "REGIME TRIBUTÁRIO\nIMPOSTOS TAMBÉM ENTRAM\nNA CONTA\nO regime tributário muda conforme estado,\noperação, empresa e produto. Por isso, decida\ncom o contador, operação por operação.\nCada produto tem uma NCM (Nomenclatura\nComum do Mercosul), que define as regras\ntributárias aplicáveis.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 197,
+      "imagem": "slides/slide-197.webp",
+      "miniatura": "miniaturas/slide-197.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "EMPRESAS DO SIMPLES NACIONAL",
+      "texto": "EMPRESAS DO SIMPLES\nNACIONAL\nO custo da compra inclui DIFAL, IPI, ICMS-ST,\nfrete e regras da NCM. Um produto de R$ 100\npode custar bem mais no fim, e o\naproveitamento de créditos é limitado.\nConclusão: imposto faz parte do custo real da\ncompra.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 198,
+      "imagem": "slides/slide-198.webp",
+      "miniatura": "miniaturas/slide-198.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "Reforma Tributária e Regimes Reforma Tributária: o que muda",
+      "texto": "Reforma Tributária e Regimes\nReforma Tributária: o que muda\nChegam a CBS e o IBS, com mudanças graduais. A\nlógica tende a ser débito na venda e crédito na\ncompra. Acompanhe com o contador.\nLucro Presumido e Lucro Real\nAlguns tributos geram créditos. O fornecedor mais\nbarato nem sempre é o mais vantajoso: compare o\ncusto efetivo da operação.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 199,
+      "imagem": "slides/slide-199.webp",
+      "miniatura": "miniaturas/slide-199.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "Nunca analise só o preço unitário Comprar bem é analisar o custo total da operação:",
+      "texto": "Nunca analise só o preço unitário\nComprar bem é analisar o custo total da operação:\nValor do produto Frete Prazos de\npagamento e\nentrega\nImpostos e créditos Regime tributário Regras fiscais da\nNCM",
+      "somenteImagem": false
+    },
+    {
+      "numero": 200,
+      "imagem": "slides/slide-200.webp",
+      "miniatura": "miniaturas/slide-200.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "O MELHOR FORNECEDOR OFERECE O MELHOR CUSTO",
+      "texto": "O MELHOR FORNECEDOR\nOFERECE O MELHOR CUSTO\nFINAL, NÃO O MENOR PREÇO.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 201,
+      "imagem": "slides/slide-201.webp",
+      "miniatura": "miniaturas/slide-201.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "33 REGRAS DE NEGOCIAÇÃO INTELIGENTE",
+      "texto": "33 REGRAS DE\nNEGOCIAÇÃO INTELIGENTE\npara compras empresariais",
+      "somenteImagem": false
+    },
+    {
+      "numero": 202,
+      "imagem": "slides/slide-202.webp",
+      "miniatura": "miniaturas/slide-202.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "33 Regras de Negociação Inteligente Regras 1 a 9",
+      "texto": "33 Regras de Negociação Inteligente\nRegras 1 a 9\nConstrua relacionamento com\n6 Mantenha histórico de preços.\n1\nfornecedores, com profissionalismo.\nConsidere os limites de autonomia do\nEntenda os interesses: ele quer vender, 7\n2 vendedor.\nvocê quer comprar bem.\nContinue negociando mesmo após\nPeça melhorias: desconto, prazo, frete 8\n3 uma melhoria.\nou condições.\nNegocie racionalmente, sem pressão\nPeça algo adicional ao receber uma 9\n4\nou impulso.\noferta.\nNão aceite a primeira proposta sem\n5\nnegociar.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 203,
+      "imagem": "slides/slide-203.webp",
+      "miniatura": "miniaturas/slide-203.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "33 Regras de Negociação Inteligente Regras 10 a 17",
+      "texto": "33 Regras de Negociação Inteligente\nRegras 10 a 17\nBusque algo em troca ao aceitar uma Defenda os interesses da empresa\n10 14\ncondição. com estratégia.\nVendedores também se preparam Use informações de mercado a seu\n11 15\npara negociar. favor.\nNão demonstre urgência: ela reduz Seja persistente: novas conversas\n12 16\nseu poder. trazem novas condições.\nObserve o comportamento e a Não tenha medo de recusar uma\n13 17\nflexibilidade do fornecedor. condição ruim.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 204,
+      "imagem": "slides/slide-204.webp",
+      "miniatura": "miniaturas/slide-204.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "33 Regras de Negociação Inteligente Regras 18 a 25",
+      "texto": "33 Regras de Negociação Inteligente\nRegras 18 a 25\nAdapte sua abordagem ao perfil do Não transforme negociação em\n18 22\nvendedor. disputa.\nQuestione respostas rápidas com\n19 Aproveite campanhas e promoções.\n23\nperguntas estratégicas.\nPeça apoio comercial: bonificações e\n20 Ouviu um não? Entenda o motivo e\nmateriais. 24\nbusque alternativas.\nOlhe além do desconto: prazo, frete,\n21 Questione reajustes e a composição\ntributos e garantia. 25\ndos preços.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 205,
+      "imagem": "slides/slide-205.webp",
+      "miniatura": "miniaturas/slide-205.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "22. Orçamentos de Compras",
+      "titulo": "33 Regras de Negociação Inteligente Regras 26 a 33",
+      "texto": "33 Regras de Negociação Inteligente\nRegras 26 a 33\nPriorize os produtos de maior impacto Suba o nível de aprovação quando\n26 30\nfinanceiro. necessário.\nControle as informações que você Sempre pergunte: “Dá para melhorar\n27 31\ncompartilha. esta condição?”\nEntre preparado: preços, tributos, Compare fornecedores pelos mesmos\n28 32\nprazos e concorrentes. critérios.\nExperiência ajuda, mas preparação\n33 Analise o custo total, não só o preço.\n29\ndecide.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 206,
+      "imagem": "slides/slide-206.webp",
+      "miniatura": "miniaturas/slide-206.webp",
+      "modulo": "Módulo 4 · Compras",
+      "capitulo": "Resumo do Módulo 4 · Checklist",
+      "titulo": "RESUMO DO MÓDULO 4 Checklist",
+      "texto": "RESUMO DO MÓDULO 4\nChecklist\n22 Existe um responsável pelas compras, com rotina de pesquisa e negociação?\n22 As cotações são comparadas pelo custo total, e não só pelo preço unitário?\n22 Impostos, créditos e regime tributário entram na decisão de quem comprar?\nSe alguma resposta for “não”, esse é o próximo ponto a treinar com a equipe.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 207,
+      "imagem": "slides/slide-207.webp",
+      "miniatura": "miniaturas/slide-207.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": null,
+      "titulo": "Módulo 5 Vendas",
+      "texto": "TREINAMENTO\nMódulo 5\nVendas\nUm guia prático, capítulo a capítulo, para transformar\nvendas em um processo previsível, escalável e lucrativo.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 208,
+      "imagem": "slides/slide-208.webp",
+      "miniatura": "miniaturas/slide-208.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "Vendas B2B: Gestão Comercial Inteligente GESTÃO COMERCIAL SE",
+      "texto": "CAPÍTULO 23\nVendas B2B: Gestão Comercial Inteligente\nGESTÃO COMERCIAL SE\nFAZ COM NÚMEROS, NÃO\nCOM SENTIMENTO.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 209,
+      "imagem": "slides/slide-209.webp",
+      "miniatura": "miniaturas/slide-209.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "Vender bem vai além de bons vendedores",
+      "texto": "Vender bem vai além de\nbons vendedores\nExige gestão comercial: cadastro organizado, Curva\nABC, política comercial clara, processo definido e\nindicadores. Só organizando o que já existe, dá para\ncrescer 48%.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 210,
+      "imagem": "slides/slide-210.webp",
+      "miniatura": "miniaturas/slide-210.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "APLIQUE HOJE Organize o cadastro de clientes e classifique",
+      "texto": "CAPÍTULO 23\nAPLIQUE HOJE\nOrganize o cadastro de clientes e classifique\npela Curva ABC. Proteja primeiro os clientes\nA.\nDefina a política comercial: preços, limite de\ndesconto e comissão sobre a margem.\nAcompanhe ticket médio, conversão, meta\nx realizado e inativos todo mês.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 211,
+      "imagem": "slides/slide-211.webp",
+      "miniatura": "miniaturas/slide-211.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "Carteira de Clientes e Curva ABC A Curva ABC mostra onde colocar mais esforço, conforme a importância financei",
+      "texto": "Carteira de Clientes e Curva ABC\nA Curva ABC mostra onde colocar mais esforço, conforme a importância financeira de cada\ncliente.\nA B C\nCliente A Cliente B Cliente C\nCerca de 20% da carteira Potencial intermediário. Menor volume ou\ne 80% do faturamento. Trabalhe para crescer. clientes novos. Precisam\nAtendimento prioritário. ser desenvolvidos.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 212,
+      "imagem": "slides/slide-212.webp",
+      "miniatura": "miniaturas/slide-212.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "Curva ABC na Prática Empresa com faturamento anual de R$ 5 milhões",
+      "texto": "Curva ABC na Prática\nEmpresa com faturamento anual de R$ 5 milhões\nClasse Clientes Faturamento\nA 40 clientes R$ 3,7 milhões\nB 120 clientes R$ 1 milhão\nC 380 clientes R$ 300 mil\nConclusão: perder poucos clientes A causa grande impacto no\nfaturamento.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 213,
+      "imagem": "slides/slide-213.webp",
+      "miniatura": "miniaturas/slide-213.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "Estrutura da Equipe Comercial Uma operação organizada tem funções claras:",
+      "texto": "Estrutura da Equipe Comercial\nUma operação organizada tem funções claras:\nDiretor Comercial Gerente Comercial SDR (Pré-vendas)\nDefine estratégia, metas e Executa a estratégia e Qualifica leads antes da\npolítica comercial. acompanha a equipe. reunião.\nVendedor Pós-venda\nTransforma oportunidades Retém e fideliza. Vender de\nem vendas. novo custa menos.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 214,
+      "imagem": "slides/slide-214.webp",
+      "miniatura": "miniaturas/slide-214.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "Política Comercial Regras que protegem a margem e evitam guerra de preços e promessas impossíveis.",
+      "texto": "Política Comercial\nRegras que protegem a margem e evitam guerra de preços e promessas impossíveis.\nTabela de preços Limite de desconto\nPor cliente, região, vendedor ou Acima do limite, exige aprovação.\nsegmento.\nComissões Prazo de pagamento\nSobre a margem, para premiar Limites claros e aprovação\nvenda lucrativa. gerencial.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 215,
+      "imagem": "slides/slide-215.webp",
+      "miniatura": "miniaturas/slide-215.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "Processo Comercial Organizado Cada etapa leva a oportunidade até a recompra.",
+      "texto": "Processo Comercial Organizado\nCada etapa leva a oportunidade até a recompra.\nProspecção Qualificação Proposta Pedido\nFaturamento Entrega Recebimento Pós-venda\nSem processo, a empresa apaga incêndios. Com processo, ganha previsibilidade.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 216,
+      "imagem": "slides/slide-216.webp",
+      "miniatura": "miniaturas/slide-216.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "Estoque e Relacionamento Vendas integradas ao estoque",
+      "texto": "Estoque e Relacionamento\nVendas integradas ao estoque\nVender sem olhar o estoque gera atraso e\ncancelamento. Acompanhe saldo, mínimo, máximo\ne produtos parados.\nHistórico e relacionamento\nRegistre ligações, WhatsApp, visitas e negociações.\nQuem controla o histórico vende no momento\ncerto.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 217,
+      "imagem": "slides/slide-217.webp",
+      "miniatura": "miniaturas/slide-217.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "AGENDA COMERCIAL E ROTEIRO DE VISITAS",
+      "texto": "AGENDA COMERCIAL E\nROTEIRO DE VISITAS\nPlanejar a rota da equipe externa reduz\ncombustível, tempo perdido e deslocamentos,\ne deixa as visitas mais produtivas.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 218,
+      "imagem": "slides/slide-218.webp",
+      "miniatura": "miniaturas/slide-218.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "Indicadores de Performance Comercial Decisões com números, não com achismo:",
+      "texto": "Indicadores de Performance Comercial\nDecisões com números, não com achismo:\nTicket Médio Taxa de Conversão Meta x Realizado\nFaturamento ÷ Pedidos Vendas ÷ Oportunidades Percentual de atingimento\nAtivos e Inativos Mix de Produtos Evolução das\nVendas\nQuem compra e quem Itens diferentes vendidos\nparou Crescimento ou queda",
+      "somenteImagem": false
+    },
+    {
+      "numero": 219,
+      "imagem": "slides/slide-219.webp",
+      "miniatura": "miniaturas/slide-219.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "INDICADORES TRANSFORMAM ACHISMO EM",
+      "texto": "INDICADORES\nTRANSFORMAM ACHISMO EM\nGESTÃO PROFISSIONAL.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 220,
+      "imagem": "slides/slide-220.webp",
+      "miniatura": "miniaturas/slide-220.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "23. Vendas B2B: Gestão Comercial Inteligente",
+      "titulo": "Força de Vendas, Digital e Dados Força de Vendas Venda Digital B2B Inteligência com",
+      "texto": "Força de Vendas, Digital e Dados\nForça de Vendas Venda Digital B2B Inteligência com\nExterna Dados\nPedidos 24h, menos\nVendedor com estoque, erros de digitação e Identifique quedas,\npreço e histórico na mão recompra mais rápida. inativos e regiões fortes\nresponde na hora e vende antes que virem\nmais. problema.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 221,
+      "imagem": "slides/slide-221.webp",
+      "miniatura": "miniaturas/slide-221.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "24. Os 3 Pilares do Crescimento Comercial",
+      "titulo": "Os 3 Pilares do Crescimento Comercial CRESCER EXIGE ATUAR",
+      "texto": "CAPÍTULO 24\nOs 3 Pilares do Crescimento Comercial\nCRESCER EXIGE ATUAR\nEM TRÊS PILARES AO\nMESMO TEMPO.\nCom indicadores e metas claras, para um\ncrescimento previsível.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 222,
+      "imagem": "slides/slide-222.webp",
+      "miniatura": "miniaturas/slide-222.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "24. Os 3 Pilares do Crescimento Comercial",
+      "titulo": "APLIQUE HOJE Calcule seu ticket médio e aumente com",
+      "texto": "CAPÍTULO 24\nAPLIQUE HOJE\nCalcule seu ticket médio e aumente com\nvenda complementar ou combos.\nCrie ações de fidelização e pós-venda para\nclientes comprarem de novo.\nTrabalhe os três pilares juntos, não só a\ncaptação de clientes novos.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 223,
+      "imagem": "slides/slide-223.webp",
+      "miniatura": "miniaturas/slide-223.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "24. Os 3 Pilares do Crescimento Comercial",
+      "titulo": "Os 3 Pilares do Crescimento Mais clientes Ticket médio maior Mais recorrência",
+      "texto": "Os 3 Pilares do Crescimento\nMais clientes Ticket médio maior Mais recorrência\nMarketing, indicação e Combos, premium e Fidelização, contratos e\npresença digital. Mas só upgrades. Pequenos assinaturas. Cliente que\ncaptar sai caro. aumentos, grande volta custa menos.\nimpacto.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 224,
+      "imagem": "slides/slide-224.webp",
+      "miniatura": "miniaturas/slide-224.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "24. Os 3 Pilares do Crescimento Comercial",
+      "titulo": "A Fórmula do Crescimento Comercial",
+      "texto": "A Fórmula do Crescimento\nComercial\nOs pilares se multiplicam: melhorar um pouco cada um gera\num efeito muito maior.\nFaturamento = Clientes × Ticket Médio × Recorrência",
+      "somenteImagem": false
+    },
+    {
+      "numero": 225,
+      "imagem": "slides/slide-225.webp",
+      "miniatura": "miniaturas/slide-225.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "25. Gestão Comercial na Prática: Dois Cenários Reais",
+      "titulo": "Gestão Comercial na Prática: Dois Cenários Reais A ALFA PRECISAVA DE",
+      "texto": "CAPÍTULO 25\nGestão Comercial na Prática: Dois Cenários Reais\nA ALFA PRECISAVA DE\nORGANIZAÇÃO; A BETA,\nDE INTELIGÊNCIA.\nSempre existe espaço para vender melhor.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 226,
+      "imagem": "slides/slide-226.webp",
+      "miniatura": "miniaturas/slide-226.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "25. Gestão Comercial na Prática: Dois Cenários Reais",
+      "titulo": "Dois casos reais A Empresa Alfa foi de R$ 480 mil para R$ 712 mil em 8",
+      "texto": "Dois casos reais\nA Empresa Alfa foi de R$ 480 mil para R$ 712 mil em 8\nmeses (+48%) só organizando a operação. A Empresa\nBeta usou inteligência comercial e saiu de R$ 2,4\nmilhões para R$ 3,18 milhões mensais (+32%).",
+      "somenteImagem": false
+    },
+    {
+      "numero": 227,
+      "imagem": "slides/slide-227.webp",
+      "miniatura": "miniaturas/slide-227.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "25. Gestão Comercial na Prática: Dois Cenários Reais",
+      "titulo": "APLIQUE HOJE Liste os clientes inativos e crie um plano de",
+      "texto": "CAPÍTULO 25\nAPLIQUE HOJE\nListe os clientes inativos e crie um plano de\nrecuperação.\nImplante ticket médio, conversão e Curva\nABC para decidir com dados.\nMonitore região, vendedor e produto para\nagir rápido nas quedas.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 228,
+      "imagem": "slides/slide-228.webp",
+      "miniatura": "miniaturas/slide-228.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "25. Gestão Comercial na Prática: Dois Cenários Reais",
+      "titulo": "DIAGNÓSTICO CENÁRIO 1: EMPRESA ALFA",
+      "texto": "DIAGNÓSTICO\nCENÁRIO 1: EMPRESA ALFA\nDISTRIBUIDORA\nHá 12 anos no mercado de construção civil, com\nfaturamento de R$ 480 mil/mês e equipe de 1\ngerente, 4 vendedores externos e 1 interno.\nO diagnóstico encontrou problemas que\ntravavam as vendas e a equipe.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 229,
+      "imagem": "slides/slide-229.webp",
+      "miniatura": "miniaturas/slide-229.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "25. Gestão Comercial na Prática: Dois Cenários Reais",
+      "titulo": "Problemas Encontrados Cadastro Sem política Visitas sem",
+      "texto": "Problemas Encontrados\nCadastro Sem política Visitas sem\ndesorganizado comercial estratégia\nDados espalhados no O mesmo produto saía a 45% das visitas para\nWhatsApp e clientes R$ 950 e R$ 1.080, nas clientes fracos; os\nesquecidos. mesmas condições. estratégicos, 60 dias sem\nvisita.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 230,
+      "imagem": "slides/slide-230.webp",
+      "miniatura": "miniaturas/slide-230.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "25. Gestão Comercial na Prática: Dois Cenários Reais",
+      "titulo": "Problemas Encontrados Falta de indicadores",
+      "texto": "Problemas Encontrados\nFalta de indicadores\nSem conversão, ticket médio ou Curva ABC.\nDecisões por percepção.\nEstoque desalinhado\nVendia sem consultar o estoque: faltava o\nimportante e sobrava o parado.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 231,
+      "imagem": "slides/slide-231.webp",
+      "miniatura": "miniaturas/slide-231.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "25. Gestão Comercial na Prática: Dois Cenários Reais",
+      "titulo": "Plano de Ação Implantado 1 2 3",
+      "texto": "Plano de Ação Implantado\n1 2 3\nOrganização do Curva ABC Política comercial\ncadastro\nA: 18% da carteira e 74% Desconto máximo de 8%\nDados padronizados: do faturamento, com e comissão sobre a\nCNPJ, comprador, última visita quinzenal. margem.\ncompra e potencial.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 232,
+      "imagem": "slides/slide-232.webp",
+      "miniatura": "miniaturas/slide-232.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "25. Gestão Comercial na Prática: Dois Cenários Reais",
+      "titulo": "Plano de Ação Implantado 4 5 6",
+      "texto": "Plano de Ação Implantado\n4 5 6\nIndicadores Agenda inteligente Estoque comercial\ncomerciais\nRotas reorganizadas: mais Mínimo e rupturas\nTicket médio, conversão e visitas, menos km. monitorados: 31% menos\ninativos acompanhados. falta de produto.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 233,
+      "imagem": "slides/slide-233.webp",
+      "miniatura": "miniaturas/slide-233.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "25. Gestão Comercial na Prática: Dois Cenários Reais",
+      "titulo": "Resultados em 120 dias TICKET MÉDIO CONVERSÃO CLIENTES INATIVOS VISITAS POR DIA",
+      "texto": "Resultados em 120 dias\nTICKET MÉDIO CONVERSÃO CLIENTES INATIVOS VISITAS POR DIA\nR$ 1.280 18% 237 7 visitas / 120 km\nR $ 1.650 31% 84 9 / 62 km",
+      "somenteImagem": false
+    },
+    {
+      "numero": 234,
+      "imagem": "slides/slide-234.webp",
+      "miniatura": "miniaturas/slide-234.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "25. Gestão Comercial na Prática: Dois Cenários Reais",
+      "titulo": "Resultado após 8 meses FATURAMENTO MARGEM LÍQUIDA CLIENTES ATIVOS EQUIPE",
+      "texto": "Resultado após 8 meses\nFATURAMENTO MARGEM LÍQUIDA CLIENTES ATIVOS EQUIPE\nR$ 480 mil 6,8% 312\nMesma\nR $ 712 mil 10,9% 421 sem contratar\n+48%\nCrescimento com organização e eficiência comercial.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 235,
+      "imagem": "slides/slide-235.webp",
+      "miniatura": "miniaturas/slide-235.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "26. Vendas Online: Marketplaces, Loja Virtual e Redes Sociais",
+      "titulo": "Vendas Online: Marketplaces, Loja Virtual e Redes Sociais CADA CANAL TEM UMA",
+      "texto": "CAPÍTULO 26\nVendas Online: Marketplaces, Loja Virtual e Redes Sociais\nCADA CANAL TEM UMA\nLÓGICA DIFERENTE.\nE o preço precisa considerar comissão, frete, impostos\ne devoluções.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 236,
+      "imagem": "slides/slide-236.webp",
+      "miniatura": "miniaturas/slide-236.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "26. Vendas Online: Marketplaces, Loja Virtual e Redes Sociais",
+      "titulo": "Vender pela internet é essencial",
+      "texto": "Vender pela internet é\nessencial\nMarketplaces trazem audiência pronta, mas cobram\ncomissão. A loja própria fortalece a marca, mas exige\ntráfego. As redes sociais vendem pelo conteúdo.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 237,
+      "imagem": "slides/slide-237.webp",
+      "miniatura": "miniaturas/slide-237.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "26. Vendas Online: Marketplaces, Loja Virtual e Redes Sociais",
+      "titulo": "APLIQUE HOJE Escolha os produtos certos: margem, peso,",
+      "texto": "CAPÍTULO 26\nAPLIQUE HOJE\nEscolha os produtos certos: margem, peso,\nvolume, risco de quebra e demanda.\nCalcule o preço com comissão, frete,\nembalagem e devoluções. Volume sem\nmargem não é lucro.\nAcompanhe indicadores por canal:\nfaturamento, margem, conversão e prazo de\nentrega.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 238,
+      "imagem": "slides/slide-238.webp",
+      "miniatura": "miniaturas/slide-238.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "26. Vendas Online: Marketplaces, Loja Virtual e Redes Sociais",
+      "titulo": "Marketplaces Mercado Livre Shopee",
+      "texto": "Marketplaces\nMercado Livre Shopee\nUm dos maiores canais do Brasil, Foco em preço, volume e\ncom alcance nacional. frequência, ideal para baixo e\nDestaque: logística e frete são médio ticket.\ngrandes diferenciais. Atenção: volume não garante\nlucro. Controle comissão e frete.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 239,
+      "imagem": "slides/slide-239.webp",
+      "miniatura": "miniaturas/slide-239.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "26. Vendas Online: Marketplaces, Loja Virtual e Redes Sociais",
+      "titulo": "Marketplaces e Social Commerce Amazon TikTok Shop",
+      "texto": "Marketplaces e Social Commerce\nAmazon TikTok Shop\nConfiança do consumidor, Social commerce: venda por\nentrega e reputação. Ideal para vídeos, lives e vitrine.\nprofissionalizar e ganhar alcance Invista em conteúdo e\nnacional. influenciadores.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 240,
+      "imagem": "slides/slide-240.webp",
+      "miniatura": "miniaturas/slide-240.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "26. Vendas Online: Marketplaces, Loja Virtual e Redes Sociais",
+      "titulo": "LOJA VIRTUAL PRÓPRIA Mais controle sobre marca, dados dos clientes e",
+      "texto": "LOJA VIRTUAL PRÓPRIA\nMais controle sobre marca, dados dos clientes e\nexperiência de compra. O desafio é gerar\ntráfego: Google Ads, redes sociais, SEO, e-mail e\nWhatsApp.\nResumo: mais controle, mais responsabilidade\npara atrair clientes.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 241,
+      "imagem": "slides/slide-241.webp",
+      "miniatura": "miniaturas/slide-241.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "26. Vendas Online: Marketplaces, Loja Virtual e Redes Sociais",
+      "titulo": "O que Fazer para Vender Online Escolha os produtos Calcule o preço",
+      "texto": "O que Fazer para Vender Online\nEscolha os produtos Calcule o preço\nMargem, peso, volume, risco de Inclua todos os custos. Sem isso,\nquebra e demanda. há prejuízo mesmo vendendo\nmuito.\nCrie bons anúncios Acompanhe indicadores\nTítulo claro, fotos reais, medidas, Margem, conversão, devoluções e\ngarantia e perguntas frequentes. prazo de entrega.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 242,
+      "imagem": "slides/slide-242.webp",
+      "miniatura": "miniaturas/slide-242.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "26. Vendas Online: Marketplaces, Loja Virtual e Redes Sociais",
+      "titulo": "Tendências das Vendas Online Social Commerce Compra por Logística rápida",
+      "texto": "Tendências das Vendas Online\nSocial Commerce Compra por Logística rápida\nconteúdo\nVendas por redes, vídeos Entrega ágil é vantagem.\nDemonstrações e provas\ne lives.\nsociais.\nMarketplaces fortes Anúncios pagos\nDisputa por preço, frete e Mais investimento para\nexperiência. alcançar clientes.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 243,
+      "imagem": "slides/slide-243.webp",
+      "miniatura": "miniaturas/slide-243.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "27. Estratégias e Ações para Aumentar as Vendas",
+      "titulo": "Estratégias e Ações para Aumentar as Vendas TODA A EMPRESA",
+      "texto": "CAPÍTULO 27\nEstratégias e Ações para Aumentar as Vendas\nTODA A EMPRESA\nVENDE.\nQuem atende, produz, entrega e resolve problemas.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 244,
+      "imagem": "slides/slide-244.webp",
+      "miniatura": "miniaturas/slide-244.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "27. Estratégias e Ações para Aumentar as Vendas",
+      "titulo": "Ações simples movem resultados",
+      "texto": "Ações simples movem\nresultados\nCrescer não depende só de contratar ou baixar preço.\nDepende de estratégia, marketing, tecnologia e\ndisciplina. Ações simples e bem feitas movem o\nresultado tanto quanto uma grande campanha.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 245,
+      "imagem": "slides/slide-245.webp",
+      "miniatura": "miniaturas/slide-245.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "27. Estratégias e Ações para Aumentar as Vendas",
+      "titulo": "APLIQUE HOJE Escolha 3 a 5 ações deste capítulo e coloque",
+      "texto": "CAPÍTULO 27\nAPLIQUE HOJE\nEscolha 3 a 5 ações deste capítulo e coloque\nem prática este mês, com meta e prazo.\nTransforme a meta mensal em meta diária e\nacompanhe em painel.\nConstrua a cultura comercial: quem atende,\nproduz e entrega também vende.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 246,
+      "imagem": "slides/slide-246.webp",
+      "miniatura": "miniaturas/slide-246.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "27. Estratégias e Ações para Aumentar as Vendas",
+      "titulo": "Ações para Vender Mais · 1 a 3 E-mail Marketing WhatsApp em SDR Terceirizado",
+      "texto": "Ações para Vender Mais · 1 a 3\nE-mail Marketing WhatsApp em SDR Terceirizado\nMassa\nOfertas, novidades, Qualifica leads e agenda\ncarrinho abandonado e Ofertas e lembretes em reuniões para o vendedor\npós-venda. escala. Segmente para fechar.\nReativa clientes. evitar bloqueios.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 247,
+      "imagem": "slides/slide-247.webp",
+      "miniatura": "miniaturas/slide-247.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "27. Estratégias e Ações para Aumentar as Vendas",
+      "titulo": "Ações para Vender Mais · 4 a 6 Closer Terceirizado Promoções Campanhas",
+      "texto": "Ações para Vender Mais · 4 a 6\nCloser Terceirizado Promoções Campanhas\nInteligentes Sazonais\nEspecialista em fechar\nnegócios de alto valor. Frete grátis, kits, Dia das Mães, Black\nbrindes, “compre 3, Friday, Natal: calendário\npague 2”. anual.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 248,
+      "imagem": "slides/slide-248.webp",
+      "miniatura": "miniaturas/slide-248.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "27. Estratégias e Ações para Aumentar as Vendas",
+      "titulo": "Ações para Vender Mais · 7 a 9 Produtos Google Pesquisa Vídeos no YouTube",
+      "texto": "Ações para Vender Mais · 7 a 9\nProdutos Google Pesquisa Vídeos no YouTube\nEncalhados\nAparece para quem já Conteúdo educativo que\nKits e descontos procura a solução. gera autoridade e\nprogressivos para liberar\nR$ 2 mil → 45 oportunidades.\ncaixa.\noportunidades → 5\ncontratos.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 249,
+      "imagem": "slides/slide-249.webp",
+      "miniatura": "miniaturas/slide-249.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "27. Estratégias e Ações para Aumentar as Vendas",
+      "titulo": "Ações para Vender Mais · 10 a 12 Meta Ads TikTok Ads Google Maps",
+      "texto": "Ações para Vender Mais · 10 a 12\nMeta Ads TikTok Ads Google Maps\nLeads, remarketing e Alcance alto com vídeos Monte listas de\nmarca. curtos e baixo custo prospecção com nome,\nAnúncio → formulário → inicial. telefone e site.\ncontato comercial.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 250,
+      "imagem": "slides/slide-250.webp",
+      "miniatura": "miniaturas/slide-250.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "27. Estratégias e Ações para Aumentar as Vendas",
+      "titulo": "Ações para Vender Mais · 13 a 15 Reativar Inativos Meta Diária Premiação Diária",
+      "texto": "Ações para Vender Mais · 13 a 15\nReativar Inativos Meta Diária Premiação Diária\n90 dias sem comprar? R$ 25 mil por dia no Vales, folgas e bônus\nCondição especial. painel: foco e ritmo. motivam a equipe.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 251,
+      "imagem": "slides/slide-251.webp",
+      "miniatura": "miniaturas/slide-251.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "27. Estratégias e Ações para Aumentar as Vendas",
+      "titulo": "Ações para Vender Mais · 16 a 18 Campanha da Ranking Comercial Indicação de",
+      "texto": "Ações para Vender Mais · 16 a 18\nCampanha da Ranking Comercial Indicação de\nBexiga Clientes\nCompetição saudável\nBateu a meta, estoura a entre os vendedores. Benefício para quem\nbexiga e ganha um indica: baixo custo de\nprêmio. aquisição.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 252,
+      "imagem": "slides/slide-252.webp",
+      "miniatura": "miniaturas/slide-252.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "27. Estratégias e Ações para Aumentar as Vendas",
+      "titulo": "Ações para Vender Mais · 19 e 20 Pós-venda Ativo",
+      "texto": "Ações para Vender Mais · 19 e 20\nPós-venda Ativo\nLigue para saber se o cliente ficou satisfeito. Gera\nconfiança, recompra e indicação.\nCultura Comercial Forte\nToda a empresa participa das vendas: quem\natende, produz, entrega ou resolve problemas.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 253,
+      "imagem": "slides/slide-253.webp",
+      "miniatura": "miniaturas/slide-253.webp",
+      "modulo": "Módulo 5 · Vendas",
+      "capitulo": "Resumo do Módulo 5 · Checklist",
+      "titulo": "RESUMO DO MÓDULO 5 Checklist",
+      "texto": "RESUMO DO MÓDULO 5\nChecklist\nHá cadastro organizado, Curva ABC e A empresa trabalha juntos os três\n23 indicadores comerciais 24 pilares: clientes, ticket médio e\nacompanhados? recorrência?\nAs decisões comerciais são guiadas\nO preço online considera comissão,\n25 por indicadores, e não pelo 26\nfrete, impostos e devoluções?\n“sentimento”?\nHá ações de crescimento em prática,\n27\ncom meta diária?\nSe alguma resposta for “não”, esse é o próximo ponto a treinar com a equipe.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 254,
+      "imagem": "slides/slide-254.webp",
+      "miniatura": "miniaturas/slide-254.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": null,
+      "titulo": "Módulo 6 Gestão de Pessoas, Cultura e Processos",
+      "texto": "TREINAMENTO\nMódulo 6\nGestão de Pessoas, Cultura e Processos\nUm guia prático, para construir uma equipe forte e\norganizar a empresa com ordem e clareza.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 255,
+      "imagem": "slides/slide-255.webp",
+      "miniatura": "miniaturas/slide-255.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada",
+      "titulo": "Pessoas: Como Construir uma Equipe Forte e Engajada CONTRATAR RÁPIDO",
+      "texto": "CAPÍTULO 28\nPessoas: Como Construir uma Equipe Forte e Engajada\nCONTRATAR RÁPIDO\nCUSTA MAIS CARO DO\nQUE CONTRATAR CERTO.\nCada erro de contratação consome tempo, dinheiro e\nenergia.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 256,
+      "imagem": "slides/slide-256.webp",
+      "miniatura": "miniaturas/slide-256.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada",
+      "titulo": "Uma equipe forte nasce de um processo claro",
+      "texto": "Uma equipe forte nasce de\num processo claro\nPerfil definido antes da vaga, onboarding estruturado\ne uma cultura que engaja. O teste final: a empresa\nfunciona bem quando o dono não está?",
+      "somenteImagem": false
+    },
+    {
+      "numero": 257,
+      "imagem": "slides/slide-257.webp",
+      "miniatura": "miniaturas/slide-257.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada",
+      "titulo": "APLIQUE HOJE Defina perfil, valores e competências antes",
+      "texto": "CAPÍTULO 28\nAPLIQUE HOJE\nDefina perfil, valores e competências antes\nde abrir qualquer vaga.\nCrie um onboarding com etapas, prazos e\nresponsável.\nDelegue uma decisão do dia a dia e veja se a\nequipe resolve sem você.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 258,
+      "imagem": "slides/slide-258.webp",
+      "miniatura": "miniaturas/slide-258.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada",
+      "titulo": "CULTURA: O ALICERCE INVISÍVEL DA EMPRESA",
+      "texto": "CULTURA: O ALICERCE\nINVISÍVEL DA EMPRESA\nToda empresa tem uma cultura, mesmo sem\nestar escrita. Sem padrões, surgem erros,\nretrabalho e desorganização.\nValores como pontualidade, organização,\nrespeito e qualidade, treinados com a equipe,\nviram diferencial competitivo.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 259,
+      "imagem": "slides/slide-259.webp",
+      "miniatura": "miniaturas/slide-259.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada",
+      "titulo": "Missão, Visão, Valores e o que Não se Tolera Uma cultura clara gera alinhamento, responsabilidade e melhores d",
+      "texto": "Missão, Visão, Valores e o que Não se Tolera\nUma cultura clara gera alinhamento, responsabilidade e melhores decisões.\nMissão Visão\nPor que a empresa existe. Onde a empresa quer chegar.\nValores Não tolerados\nComo a empresa deve agir. Falta de ética, desrespeito,\nacomodação.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 260,
+      "imagem": "slides/slide-260.webp",
+      "miniatura": "miniaturas/slide-260.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada",
+      "titulo": "Exemplo: Distribuidora PET Missão Visão",
+      "texto": "Exemplo: Distribuidora PET\nMissão Visão\nProdutos Ser a principal\ndisponíveis para distribuidora\npet shops regional do\nvenderem com segmento em 10\nsegurança. anos.\nValores Não tolerar\nAgilidade, Atrasos, falta de\norganização, retorno,\ncompromisso e informação errada\ntransparência. e desrespeito.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 261,
+      "imagem": "slides/slide-261.webp",
+      "miniatura": "miniaturas/slide-261.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada",
+      "titulo": "CULTURA FORTE NÃO É O QUE ESTÁ ESCRITO, MAS O QUE SE",
+      "texto": "CULTURA FORTE NÃO É O QUE\nESTÁ ESCRITO, MAS O QUE SE\nPRATICA TODO DIA.\nValores no dia a dia trazem agilidade, menos conflito e crescimento organizado.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 262,
+      "imagem": "slides/slide-262.webp",
+      "miniatura": "miniaturas/slide-262.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada",
+      "titulo": "Rituais Criam Disciplina Hábitos que geram mais comunicação e menos retrabalho:",
+      "texto": "Rituais Criam Disciplina\nHábitos que geram mais comunicação e menos retrabalho:\nReunião diária Reunião semanal\nAlinha prioridades e problemas. Vendas, financeiro, produção e\nentregas.\nFeedback mensal Reconhecimento\nDesenvolvimento individual. Valoriza resultados e pessoas.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 263,
+      "imagem": "slides/slide-263.webp",
+      "miniatura": "miniaturas/slide-263.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada",
+      "titulo": "Funções e Liderança Funções claras",
+      "texto": "Funções e Liderança\nFunções claras\nDescreva objetivo, responsabilidades, indicadores\ne competências de cada cargo. Problema sem dono\nnão se resolve.\nComo identificar líderes\nÓtimo funcionário nem sempre é ótimo líder.\nLiderar é desenvolver pessoas, delegar e resolver\nconflitos.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 264,
+      "imagem": "slides/slide-264.webp",
+      "miniatura": "miniaturas/slide-264.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada",
+      "titulo": "Liderança e Engajamento Inteligência Engajamento Employer Branding",
+      "texto": "Liderança e Engajamento\nInteligência Engajamento Employer Branding\nemocional\nSalário não basta: Mostre cultura,\nEm vez de culpar a crescimento, treinamentos e\nequipe, o líder analisa os reconhecimento e conquistas para atrair\ndados e corrige propósito engajam. talentos.\nprocessos.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 265,
+      "imagem": "slides/slide-265.webp",
+      "miniatura": "miniaturas/slide-265.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "28. Pessoas: Como Construir uma Equipe Forte e Engajada",
+      "titulo": "Contratação e Autonomia Contratar certo Onboarding Empresa sem o dono",
+      "texto": "Contratação e Autonomia\nContratar certo Onboarding Empresa sem o dono\nAvalie atitude, Apresente empresa, Processos, líderes,\npontualidade e vontade cultura, processos e indicadores e delegação\nde aprender. Técnica se organograma desde o mantêm tudo\nensina. primeiro dia. funcionando.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 266,
+      "imagem": "slides/slide-266.webp",
+      "miniatura": "miniaturas/slide-266.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "Procedimentos de Trabalho e Organograma DIAGNOSTICAR,",
+      "texto": "CAPÍTULO 29\nProcedimentos de Trabalho e Organograma\nDIAGNOSTICAR,\nDOCUMENTAR E REPETIR.\nÉ o que tira a operação da cabeça do dono e coloca\nno papel.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 267,
+      "imagem": "slides/slide-267.webp",
+      "miniatura": "miniaturas/slide-267.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "Ordem e clareza Uma empresa funciona com ordem quando cada",
+      "texto": "Ordem e clareza\nUma empresa funciona com ordem quando cada\npessoa sabe seu papel e cada processo tem um\npadrão. Organograma, procedimentos e checklists\ntransformam conhecimento solto em rotina replicável.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 268,
+      "imagem": "slides/slide-268.webp",
+      "miniatura": "miniaturas/slide-268.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "APLIQUE HOJE Desenhe o organograma nos três níveis:",
+      "texto": "CAPÍTULO 29\nAPLIQUE HOJE\nDesenhe o organograma nos três níveis:\nestratégico, tático e operacional.\nDocumente os setores críticos em checklists\nsimples.\nRitualize a conferência para achar falhas\nantes que virem prejuízo.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 269,
+      "imagem": "slides/slide-269.webp",
+      "miniatura": "miniaturas/slide-269.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "O QUE É O ORGANOGRAMA É o mapa da empresa: setores, responsáveis,",
+      "texto": "O QUE É O ORGANOGRAMA\nÉ o mapa da empresa: setores, responsáveis,\nhierarquia e comunicação. Até empresas\npequenas precisam dele para dar clareza à\noperação.\nPermite ao empresário enxergar e organizar o\nnegócio de forma estratégica.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 270,
+      "imagem": "slides/slide-270.webp",
+      "miniatura": "miniaturas/slide-270.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "Os Três Níveis da Empresa Estratégico Tático Operacional",
+      "texto": "Os Três Níveis da Empresa\nEstratégico Tático Operacional\nMetas, investimentos e Planos e coordenação dos Tarefas do dia a dia.\nprioridades. setores. O operacional executa.\nO estratégico decide. O tático organiza.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 271,
+      "imagem": "slides/slide-271.webp",
+      "miniatura": "miniaturas/slide-271.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "Procedimentos de Trabalho O que são",
+      "texto": "Procedimentos de Trabalho\nO que são\nO passo a passo padrão de uma tarefa: quem faz,\ncomo, quando e com qual resultado.\nPor que importam\nA empresa não depende da memória das pessoas.\nTreinar e delegar fica mais fácil.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 272,
+      "imagem": "slides/slide-272.webp",
+      "miniatura": "miniaturas/slide-272.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "Como Criar Procedimentos Exemplo: contas a pagar = receber, conferir, registrar, agendar e dar baixa.",
+      "texto": "Como Criar Procedimentos\nExemplo: contas a pagar = receber, conferir, registrar, agendar e dar baixa.\n1 2 3\nListe os setores Identifique as Documente o passo\ntarefas a passo\nMapeie todos os setores.\nAs mais importantes de Responsável, frequência\ncada um. e resultado.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 273,
+      "imagem": "slides/slide-273.webp",
+      "miniatura": "miniaturas/slide-273.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "Checklist, Conferência e Diagnóstico Checklist Conferência Diagnóstico",
+      "texto": "Checklist, Conferência e Diagnóstico\nChecklist Conferência Diagnóstico\noperacional\nVerifique contas Encontre gargalos e\nO procedimento diz pendentes, boletos sem riscos e decida com fatos,\ncomo fazer; o checklist baixa e comprovantes não achismo.\nconfirma se foi feito. faltando.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 274,
+      "imagem": "slides/slide-274.webp",
+      "miniatura": "miniaturas/slide-274.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "Rotinas que Geram Controle Tirar tarefas sem sentido",
+      "texto": "Rotinas que Geram Controle\nTirar tarefas sem sentido\nElimine o repetitivo e desnecessário ou\nautomatize.\nRitualizar tarefas\nDia, horário e responsável fixos. Ex.: conferência\nfinanceira diária.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 275,
+      "imagem": "slides/slide-275.webp",
+      "miniatura": "miniaturas/slide-275.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "Fluxograma: Como a Empresa Funciona O desenho do caminho de um processo. Exemplo de venda:",
+      "texto": "Fluxograma: Como a Empresa Funciona\nO desenho do caminho de um processo. Exemplo de venda:\nOrçamento Proposta Aprovação Financeiro Faturamento\nEstoque Entrega Recebimento Pós-venda\nMostra onde estão os gargalos e falhas.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 276,
+      "imagem": "slides/slide-276.webp",
+      "miniatura": "miniaturas/slide-276.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "Setores, Treinamento e Cargos Procedimentos por Treinamento Descrição de cargos",
+      "texto": "Setores, Treinamento e Cargos\nProcedimentos por Treinamento Descrição de cargos\nsetor\nVídeos, checklists e Objetivo, tarefas e\nFinanceiro, comercial, manuais para integrar indicadores tornam a\nestoque, compras e mais rápido. cobrança objetiva.\natendimento, cada um\ndocumentado.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 277,
+      "imagem": "slides/slide-277.webp",
+      "miniatura": "miniaturas/slide-277.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "29. Procedimentos de Trabalho e Organograma",
+      "titulo": "Como Aplicar em 10 Passos 1 Liste setores e responsáveis. 6 Desenvolva fluxogramas.",
+      "texto": "Como Aplicar em 10 Passos\n1 Liste setores e responsáveis. 6 Desenvolva fluxogramas.\n2 Monte o organograma atual. 7 Treine a equipe.\n3 Identifique as tarefas principais. 8 Monitore o cumprimento.\n4 Priorize as tarefas críticas. 9 Faça revisões semanais.\nComece pelos setores com mais erros e\n5 Crie procedimentos e checklists.\n10\nreclamações.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 278,
+      "imagem": "slides/slide-278.webp",
+      "miniatura": "miniaturas/slide-278.webp",
+      "modulo": "Módulo 6 · Gestão de Pessoas, Cultura e Processos",
+      "capitulo": "Resumo do Módulo 6 · Checklist",
+      "titulo": "RESUMO DO MÓDULO 6 Checklist",
+      "texto": "RESUMO DO MÓDULO 6\nChecklist\n28 Existe um processo claro de contratação, e a empresa funciona bem sem o dono?\n29 O organograma está definido e os procedimentos críticos estão em checklists?\nSe alguma resposta for “não”, esse é o próximo ponto a treinar com a equipe.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 279,
+      "imagem": "slides/slide-279.webp",
+      "miniatura": "miniaturas/slide-279.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": null,
+      "titulo": "Módulo 7 Contabilidade para Empresários",
+      "texto": "TREINAMENTO\nMódulo 7\nContabilidade para Empresários\nUm guia prático, para transformar a contabilidade de\nobrigação em proteção, controle e decisão.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 280,
+      "imagem": "slides/slide-280.webp",
+      "miniatura": "miniaturas/slide-280.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": "30. Contabilidade Não é Custo",
+      "titulo": "Contabilidade Não é Custo CONTABILIDADE É O",
+      "texto": "CAPÍTULO 30\nContabilidade Não é Custo\nCONTABILIDADE É O\nSISTEMA DE SEGURANÇA\nDA SUA EMPRESA.\nQuem acompanha antes ganha previsibilidade.\nQuem cuida depois, paga caro.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 281,
+      "imagem": "slides/slide-281.webp",
+      "miniatura": "miniaturas/slide-281.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": "30. Contabilidade Não é Custo",
+      "titulo": "Muito além de pagar imposto",
+      "texto": "Muito além de pagar\nimposto\nA contabilidade moderna protege, alerta e previne\nriscos. Erros que parecem pequenos custam caro: a\nReceita cruza dados o tempo todo, e diferenças geram\nfiscalização.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 282,
+      "imagem": "slides/slide-282.webp",
+      "miniatura": "miniaturas/slide-282.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": "30. Contabilidade Não é Custo",
+      "titulo": "APLIQUE HOJE Separe pessoa física de jurídica. Despesa",
+      "texto": "CAPÍTULO 30\nAPLIQUE HOJE\nSepare pessoa física de jurídica. Despesa\npessoal fora do CNPJ, sem exceção.\nConfira se estoque, financeiro e\ncontabilidade contam a mesma história.\nMarque uma reunião mensal fixa com o\ncontador.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 283,
+      "imagem": "slides/slide-283.webp",
+      "miniatura": "miniaturas/slide-283.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": "30. Contabilidade Não é Custo",
+      "titulo": "O ERRO QUE PARECE PEQUENO MISTURAR PESSOA FÍSICA",
+      "texto": "O ERRO QUE PARECE PEQUENO\nMISTURAR PESSOA FÍSICA\nCOM JURÍDICA\nPagar contas pessoais pela empresa ou retirar\ndinheiro sem registro distorce o lucro real e tira\no controle financeiro.\nRegra: contas pessoais separadas das contas da\nempresa.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 284,
+      "imagem": "slides/slide-284.webp",
+      "miniatura": "miniaturas/slide-284.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": "30. Contabilidade Não é Custo",
+      "titulo": "E TAMBÉM RISCO FISCAL O ESTOQUE PODE",
+      "texto": "E TAMBÉM RISCO FISCAL\nO ESTOQUE PODE\nESCONDER PREJUÍZO\nUm estoque desorganizado esconde perdas,\nfurtos, excesso de compras e divergências\nentre o físico e o sistema.\nCompras, fiscal, financeiro e contabilidade\nprecisam estar integrados.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 285,
+      "imagem": "slides/slide-285.webp",
+      "miniatura": "miniaturas/slide-285.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": "30. Contabilidade Não é Custo",
+      "titulo": "Situações de Risco no Estoque Compra com nota, venda Venda com nota, entrada",
+      "texto": "Situações de Risco no Estoque\nCompra com nota, venda Venda com nota, entrada\nsem nota sem registro\nO estoque fiscal fica maior que o Mais vendas do que compras\nfísico. registradas.\nEx.: sistema com 1.000 unidades, Ex.: 500 compradas × 900\nprateleira com 700. vendidas.\nRisco: autuação e problemas Risco: o cruzamento de dados\ntributários. identifica a divergência.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 286,
+      "imagem": "slides/slide-286.webp",
+      "miniatura": "miniaturas/slide-286.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": "30. Contabilidade Não é Custo",
+      "titulo": "Coerência das Informações Caixa contábil não pode virar ficção",
+      "texto": "Coerência das Informações\nCaixa contábil não pode virar ficção\nQuando o saldo do sistema não bate com o\ndinheiro real, as decisões ficam erradas.\nA Receita cruza dados o tempo todo\nNotas, SPED, bancos, PIX, cartões e folha são\ncomparados. Mantenha tudo coerente.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 287,
+      "imagem": "slides/slide-287.webp",
+      "miniatura": "miniaturas/slide-287.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": "30. Contabilidade Não é Custo",
+      "titulo": "OPERAÇÃO IRREGULAR CUSTA CARO",
+      "texto": "OPERAÇÃO IRREGULAR\nCUSTA CARO\nVender sem nota, estoque sem conferência e\nobrigações atrasadas viram problemas fiscais,\nfinanceiros e de reputação.\nEmpresa organizada evita multas e prejuízos.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 288,
+      "imagem": "slides/slide-288.webp",
+      "miniatura": "miniaturas/slide-288.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": "30. Contabilidade Não é Custo",
+      "titulo": "A Reunião Mensal com o Contador Uma reunião por mês, dividida em quatro áreas:",
+      "texto": "A Reunião Mensal com o Contador\nUma reunião por mês, dividida em quatro áreas:\nTributário Fiscal\nRegime, oportunidades e multas. Estoque, notas e pendências.\nTrabalhista Estratégico\nFolha, encargos e obrigações. Mudanças e decisões tributárias.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 289,
+      "imagem": "slides/slide-289.webp",
+      "miniatura": "miniaturas/slide-289.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": "30. Contabilidade Não é Custo",
+      "titulo": "O CONTADOR DEIXA DE SER OPERACIONAL E VIRA APOIO",
+      "texto": "O CONTADOR DEIXA DE SER\nOPERACIONAL E VIRA APOIO\nESTRATÉGICO.",
+      "somenteImagem": false
+    },
+    {
+      "numero": 290,
+      "imagem": "slides/slide-290.webp",
+      "miniatura": "miniaturas/slide-290.webp",
+      "modulo": "Módulo 7 · Contabilidade para Empresários",
+      "capitulo": "Resumo do Módulo 7 · Checklist",
+      "titulo": "RESUMO DO MÓDULO 7 Checklist",
+      "texto": "RESUMO DO MÓDULO 7\nChecklist\nA empresa separa pessoa física de jurídica, confere estoque físico, fiscal e contábil e faz\n30\nreunião mensal com o contador?\nSe alguma resposta for “não”, esse é o próximo ponto a treinar com a equipe.",
+      "somenteImagem": false
+    }
+  ]
+}

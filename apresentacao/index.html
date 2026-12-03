@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apresentação MEL</title>
+  <meta name="description" content="Apresentação do Treinamento MEL: módulos, capítulos e checklists.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="apresentacao.css">
+</head>
+<body>
+  <div class="palco" id="palco">
+    <!-- Slide atual: a imagem é a página original do PDF, sem nenhuma alteração -->
+    <figure class="slide" id="slide">
+      <img id="slideImg" alt="" draggable="false">
+      <figcaption class="sr-only" id="slideTexto"></figcaption>
+    </figure>
+
+    <button class="seta seta--esq" id="anterior" aria-label="Slide anterior">‹</button>
+    <button class="seta seta--dir" id="proximo" aria-label="Próximo slide">›</button>
+
+    <div class="barra-progresso"><span id="progresso"></span></div>
+
+    <div class="controles" id="controles">
+      <button class="ctrl" id="btnSumario" aria-label="Abrir sumário" title="Sumário (S)">☰</button>
+      <button class="ctrl" id="btnGrade" aria-label="Ver todos os slides" title="Todos os slides (G)">▦</button>
+      <div class="contador">
+        <input id="numSlide" type="number" min="1" aria-label="Ir para o slide"> <span>/ <b id="total"></b></span>
+      </div>
+      <span class="local" id="local"></span>
+      <button class="ctrl" id="btnTela" aria-label="Tela cheia" title="Tela cheia (F)">⛶</button>
+    </div>
+  </div>
+
+  <!-- Sumário por módulo e capítulo -->
+  <aside class="painel" id="sumario" aria-hidden="true">
+    <div class="painel__topo">
+      <h2>Sumário</h2>
+      <button class="ctrl" data-fechar aria-label="Fechar sumário">✕</button>
+    </div>
+    <nav id="listaSumario"></nav>
+  </aside>
+
+  <!-- Grade com todos os slides -->
+  <section class="grade" id="grade" aria-hidden="true">
+    <div class="grade__topo">
+      <h2>Todos os slides</h2>
+      <button class="ctrl" data-fechar aria-label="Fechar grade">✕</button>
+    </div>
+    <div class="grade__itens" id="gradeItens"></div>
+  </section>
+
+  <div class="ajuda" id="ajuda">← → navegar · F tela cheia · G todos os slides · S sumário</div>
+
+  <script src="slides.js"></script>
+  <script src="apresentacao.js"></script>
+</body>
+</html>
