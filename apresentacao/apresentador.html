@@ -33,8 +33,20 @@
         </div>
       </div>
 
-      <div class="rotulo">Anotações (texto do slide)</div>
-      <div class="notas" id="notas"></div>
+      <div class="notas-topo">
+        <span class="rotulo">Anotações do slide <b id="numNota"></b></span>
+        <span class="salvo" id="salvo"></span>
+      </div>
+      <textarea class="notas" id="notas" placeholder="Escreva aqui suas anotações para este slide. Elas são salvas sozinhas."></textarea>
+      <div class="notas-acoes">
+        <button id="btnExportar" title="Baixa um arquivo com todas as anotações (backup ou para levar a outro computador)">⤓ Exportar</button>
+        <button id="btnImportar" title="Carrega anotações de um arquivo exportado">⤒ Importar</button>
+        <input type="file" id="arquivoNotas" accept=".json,application/json" hidden>
+      </div>
+      <details class="texto-slide">
+        <summary>Texto que está no slide</summary>
+        <div id="textoSlide"></div>
+      </details>
     </aside>
   </main>
 

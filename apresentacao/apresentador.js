@@ -42,6 +42,64 @@
   $('total').textContent = total;
   $('campoNum').max = total;
 
+  // ===== Anotações: editáveis, salvas sozinhas no navegador =====
+  // Ficam guardadas neste computador e neste navegador (localStorage), por número do slide.
+  // Para levar a outro computador ou fazer backup: Exportar gera um arquivo .json; Importar carrega.
+  const CHAVE = 'mel-anotacoes';
+  let anotacoes = {};
+  try { anotacoes = JSON.parse(localStorage.getItem(CHAVE) || '{}'); } catch (e) { anotacoes = {}; }
+  let notaSlide = null, timerSalvar = null, timerAviso = null;
+  const avisar = (txt) => {
+    $('salvo').textContent = txt; $('salvo').style.opacity = 1;
+    clearTimeout(timerAviso); timerAviso = setTimeout(() => { $('salvo').style.opacity = 0; }, 2000);
+  };
+  const gravar = () => {
+    try { localStorage.setItem(CHAVE, JSON.stringify(anotacoes)); avisar('✓ Salvo'); }
+    catch (e) { avisar('⚠ Não foi possível salvar neste navegador'); }
+  };
+  function salvarAgora() {
+    if (notaSlide === null) return;
+    clearTimeout(timerSalvar); timerSalvar = null;
+    const t = $('notas').value;
+    if ((anotacoes[notaSlide] || '') === t) return;
+    if (t.trim()) anotacoes[notaSlide] = t; else delete anotacoes[notaSlide];
+    gravar();
+  }
+  $('notas').addEventListener('focus', () => { notaSlide = atual + 1; });
+  $('notas').addEventListener('input', () => { notaSlide = atual + 1; clearTimeout(timerSalvar); timerSalvar = setTimeout(salvarAgora, 600); });
+  $('notas').addEventListener('blur', salvarAgora);
+  // Enquanto digita, as teclas escrevem na nota e não trocam de slide. Esc sai da nota.
+  $('notas').addEventListener('keydown', (e) => { e.stopPropagation(); if (e.key === 'Escape') $('notas').blur(); });
+  window.addEventListener('beforeunload', salvarAgora);
+  // Outra aba do apresentador editou: recarrega
+  window.addEventListener('storage', (e) => {
+    if (e.key !== CHAVE) return;
+    try { anotacoes = JSON.parse(e.newValue || '{}'); } catch (err) { return; }
+    if (document.activeElement !== $('notas')) $('notas').value = anotacoes[atual + 1] || '';
+  });
+
+  $('btnExportar').addEventListener('click', (e) => {
+    salvarAgora();
+    const blob = new Blob([JSON.stringify({ apresentacao: 'Apresentação MEL', exportadoEm: new Date().toISOString(), anotacoes }, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `anotacoes-apresentacao-mel-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click(); URL.revokeObjectURL(a.href); e.currentTarget.blur();
+  });
+  $('btnImportar').addEventListener('click', (e) => { $('arquivoNotas').click(); e.currentTarget.blur(); });
+  $('arquivoNotas').addEventListener('change', async () => {
+    const f = $('arquivoNotas').files[0]; if (!f) return;
+    try {
+      const dados = JSON.parse(await f.text());
+      const novas = dados.anotacoes || dados;
+      const qtd = Object.keys(novas).length;
+      if (!confirm(`Importar ${qtd} anotação(ões)? As anotações dos mesmos slides serão substituídas.`)) return;
+      Object.assign(anotacoes, novas); gravar();
+      $('notas').value = anotacoes[atual + 1] || '';
+    } catch (err) { alert('Arquivo inválido: use um arquivo gerado pelo botão Exportar.'); }
+    $('arquivoNotas').value = '';
+  });
+
   const mostrar = (i) => {
     atual = Math.max(0, Math.min(total - 1, i));
     const s = slides[atual];
@@ -56,10 +114,12 @@
     quadroProx.classList.toggle('acabou', !prox);
     if (prox) $('imgProx').src = prox.miniatura || prox.imagem;
 
-    const notas = $('notas');
-    notas.textContent = s.texto || 'Este slide é só imagem (sem texto).';
-    notas.classList.toggle('vazio', !s.texto);
-    notas.scrollTop = 0;
+    salvarAgora(); // garante que a nota do slide anterior foi gravada
+    $('numNota').textContent = atual + 1;
+    $('notas').value = anotacoes[atual + 1] || '';
+    notaSlide = atual + 1;
+    $('notas').scrollTop = 0;
+    $('textoSlide').textContent = s.texto || 'Este slide é só imagem (sem texto).';
 
     $('btnAnt').disabled = atual === 0;
     $('btnProx').disabled = atual === total - 1;

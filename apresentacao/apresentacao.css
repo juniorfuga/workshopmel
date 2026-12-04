@@ -106,3 +106,13 @@ body.ocioso .seta { opacity: 0; pointer-events: none; }
 /* ===== Tela preta (tecla B ou pelo modo apresentador) ===== */
 body.preto .slide img { opacity: 0 !important; }
 body.preto .slide { box-shadow: none; }
+
+/* ===== Tela inteira =====
+   O slide encosta nas 4 bordas: sem margem, sem moldura. Em monitor ou TV 16:9 (Full HD, 4K, TVs de 55")
+   ele cobre 100% da tela em tela cheia (tecla F).
+   Em telas de outra proporção (ex.: notebook 16:10), a tecla Z liga "preencher": cobre tudo cortando
+   uma faixa mínima das bordas do slide. */
+:fullscreen, :fullscreen body { background: #000; }
+:fullscreen .slide { box-shadow: none; }
+body.preencher .slide { width: 100vw; height: 100vh; aspect-ratio: auto; box-shadow: none; }
+body.preencher .slide img { object-fit: cover; }

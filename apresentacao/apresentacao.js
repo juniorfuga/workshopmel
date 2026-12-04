@@ -211,6 +211,7 @@
       case 'g': case 'G': abrir(gradeEl); break;
       case 's': case 'S': sumarioEl.classList.contains('aberto') ? fecharTudo() : abrir(sumarioEl); break;
       case 'p': case 'P': abrirApresentador(); break;
+      case 'z': case 'Z': document.body.classList.toggle('preencher'); localStorage.setItem('mel-preencher', document.body.classList.contains('preencher') ? '1' : ''); break;
       case 'b': case 'B': case '.': definirPreto(!preto); break;
     }
   });
@@ -224,6 +225,7 @@
 
   window.addEventListener('hashchange', () => { const n = parseInt(location.hash.slice(1), 10); if (n && n - 1 !== atual) ir(n - 1, { instantaneo: true }); });
 
+  if (localStorage.getItem('mel-preencher')) document.body.classList.add('preencher');
   const inicial = parseInt(location.hash.slice(1), 10);
   ir(inicial ? inicial - 1 : 0, { instantaneo: true });
 })();
