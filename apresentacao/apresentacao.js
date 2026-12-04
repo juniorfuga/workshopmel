@@ -37,18 +37,32 @@
     return [m && m.titulo, c && c.titulo].filter(Boolean).join(' · ');
   };
 
+  // Cada troca ganha um número; só a mais recente chega à tela (cliques rápidos nunca se perdem nem se embaralham)
+  let pedido = 0;
+
   const ir = (i, { instantaneo = false } = {}) => {
     i = Math.max(0, Math.min(total - 1, i));
     const s = slides[i];
     atual = i;
+    const meu = ++pedido;
+
+    // Espera a imagem nova estar carregada e decodificada antes de trocar,
+    // para a tela nunca ficar parada no slide antigo nem piscar em branco
+    const nova = cache.get(i) || new Image();
+    if (!cache.has(i)) { nova.src = s.imagem; cache.set(i, nova); }
+    const pronta = nova.decode ? nova.decode().catch(() => {}) : Promise.resolve();
 
     const trocar = () => {
+      if (meu !== pedido) return;
       img.src = s.imagem;
       img.alt = s.titulo || `Slide ${i + 1}`;
       img.classList.remove('trocando');
     };
-    if (instantaneo) trocar();
-    else { img.classList.add('trocando'); setTimeout(trocar, 120); }
+    if (instantaneo) pronta.then(trocar);
+    else {
+      img.classList.add('trocando');
+      Promise.all([pronta, new Promise((r) => setTimeout(r, 90))]).then(trocar);
+    }
 
     texto.textContent = s.texto || '';
     numSlide.value = i + 1;
@@ -129,22 +143,40 @@
   $('btnTela').addEventListener('click', telaCheia);
 
   // ===== Navegação =====
-  $('proximo').addEventListener('click', proximo);
-  $('anterior').addEventListener('click', anterior);
-  img.addEventListener('click', (e) => {
-    const r = img.getBoundingClientRect();
-    (e.clientX - r.left) < r.width * 0.3 ? anterior() : proximo();
-  });
+  // Botões: tiram o foco depois do clique, senão o Espaço/Enter seguinte "aperta" o botão de novo
+  const semFoco = (fn) => (e) => { fn(); e.currentTarget.blur(); };
+  $('proximo').addEventListener('click', semFoco(proximo));
+  $('anterior').addEventListener('click', semFoco(anterior));
 
-  numSlide.addEventListener('change', () => ir((+numSlide.value || 1) - 1, { instantaneo: true }));
-  numSlide.addEventListener('keydown', (e) => e.stopPropagation());
+  // Clique em qualquer lugar do slide avança (como no PowerPoint).
+  // Usa pointerdown/pointerup em vez de "click": o click some quando o mouse mexe um pouquinho
+  // durante o clique (o navegador entende como arrastar a imagem). Deslizar no celular também passa por aqui.
+  img.draggable = false;
+  const palco = document.querySelector('.palco');
+  let toque = null;
+  palco.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0 || e.target.closest('button, input, .controles')) return;
+    toque = { x: e.clientX, y: e.clientY };
+  });
+  palco.addEventListener('pointerup', (e) => {
+    if (!toque || aberto()) { toque = null; return; }
+    const dx = e.clientX - toque.x, dy = e.clientY - toque.y;
+    toque = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) (dx < 0 ? proximo : anterior)();
+    else if (Math.abs(dx) < 30 && Math.abs(dy) < 30) proximo();
+  });
+  palco.addEventListener('pointercancel', () => { toque = null; });
+  palco.addEventListener('contextmenu', (e) => { e.preventDefault(); anterior(); }); // botão direito volta
+
+  numSlide.addEventListener('change', () => { ir((+numSlide.value || 1) - 1, { instantaneo: true }); numSlide.blur(); });
+  numSlide.addEventListener('keydown', (e) => { e.stopPropagation(); if (e.key === 'Escape') numSlide.blur(); });
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') { if (aberto()) fecharTudo(); return; }
     if (gradeEl.classList.contains('aberta')) return;
     switch (e.key) {
-      case 'ArrowRight': case 'PageDown': case ' ': case 'Enter': e.preventDefault(); proximo(); break;
-      case 'ArrowLeft': case 'PageUp': case 'Backspace': e.preventDefault(); anterior(); break;
+      case 'ArrowRight': case 'ArrowDown': case 'PageDown': case ' ': case 'Enter': e.preventDefault(); proximo(); break;
+      case 'ArrowLeft': case 'ArrowUp': case 'PageUp': case 'Backspace': e.preventDefault(); anterior(); break;
       case 'Home': ir(0); break;
       case 'End': ir(total - 1); break;
       case 'f': case 'F': telaCheia(); break;
@@ -153,20 +185,10 @@
     }
   });
 
-  // Toque: deslizar para os lados no celular/tablet
-  let x0 = null;
-  document.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
-  document.addEventListener('touchend', (e) => {
-    if (x0 === null || aberto()) return;
-    const dx = e.changedTouches[0].clientX - x0;
-    if (Math.abs(dx) > 50) (dx < 0 ? proximo : anterior)();
-    x0 = null;
-  });
-
   // Esconde controles e cursor quando o mouse fica parado
   let t;
   const acordar = () => { document.body.classList.remove('ocioso'); clearTimeout(t); t = setTimeout(() => { if (!aberto()) document.body.classList.add('ocioso'); }, 2500); };
-  ['mousemove', 'touchstart', 'keydown'].forEach((ev) => document.addEventListener(ev, acordar, { passive: true }));
+  ['mousemove', 'pointerdown', 'keydown'].forEach((ev) => document.addEventListener(ev, acordar, { passive: true }));
   acordar();
   setTimeout(() => $('ajuda').classList.add('sumir'), 4000);
 

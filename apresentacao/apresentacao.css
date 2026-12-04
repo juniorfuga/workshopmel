@@ -14,7 +14,7 @@ button { font: inherit; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ===== Palco: o slide sempre em 16:9, centralizado, sem cortar nada ===== */
-.palco { position: fixed; inset: 0; display: grid; place-items: center; }
+.palco { position: fixed; inset: 0; display: grid; place-items: center; user-select: none; -webkit-user-select: none; touch-action: pan-y pinch-zoom; cursor: pointer; }
 .slide {
   margin: 0;
   width: min(100vw, calc(100vh * 16 / 9));
@@ -53,7 +53,8 @@ button { font: inherit; }
   max-width: calc(100vw - 24px);
 }
 body.ocioso .controles { opacity: 0; transform: translate(-50%, 10px); pointer-events: none; }
-body.ocioso { cursor: none; }
+body.ocioso, body.ocioso .palco { cursor: none; }
+body.ocioso .seta { opacity: 0; pointer-events: none; }
 .ctrl { background: transparent; border: 0; color: var(--texto); width: 38px; height: 38px; border-radius: 50%; cursor: pointer; font-size: 18px; flex: none; }
 .ctrl:hover { background: rgba(227, 194, 122, 0.15); color: var(--dourado); }
 .contador { display: flex; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; color: var(--suave); flex: none; }

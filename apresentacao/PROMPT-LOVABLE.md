@@ -55,11 +55,12 @@ Os caminhos `imagem` e `miniatura` são relativos ao `BASE_URL`. Carregue o `sli
 
 ## Funcionalidades
 
-1. **Palco do slide**: fundo preto (#0b0b0c), slide centralizado ocupando o máximo possível da tela em 16:9, com sombra suave. Troca de slide com fade rápido (cerca de 200 ms), sem deslizar nem dar zoom.
+1. **Palco do slide**: fundo preto (#0b0b0c), slide centralizado ocupando o máximo possível da tela em 16:9, com sombra suave. Troca de slide com fade rápido (cerca de 200 ms), sem deslizar nem dar zoom. Só troque a imagem depois que a nova estiver carregada (`img.decode()`), e se vários cliques chegarem seguidos, mostre sempre o último pedido: nunca pode ficar parado no slide antigo.
 2. **Navegação**:
-   - Teclado: → / Espaço / Enter / PageDown avançam; ← / Backspace / PageUp voltam; Home vai ao primeiro slide; End ao último.
-   - Clique no slide: terço esquerdo volta, o restante avança.
-   - Setas laterais grandes e discretas, que aparecem ao passar o mouse.
+   - Teclado e passador de slides (controle remoto): → / ↓ / Espaço / Enter / PageDown avançam; ← / ↑ / Backspace / PageUp voltam; Home vai ao primeiro slide; End ao último.
+   - Clique em **qualquer ponto** do slide **sempre avança** (como no PowerPoint); botão direito volta. Use `pointerdown`/`pointerup` no palco (não o evento `click` da imagem), aceitando até ~30 px de movimento do mouse, e `draggable=false` na imagem: assim nenhum clique se perde.
+   - Setas laterais grandes e discretas, que aparecem ao mexer o mouse. Quando os controles somem, as setas também param de receber clique.
+   - Depois de clicar num botão ou digitar o número do slide, tire o foco dele (`blur`), para o teclado e o passador continuarem funcionando.
    - Celular e tablet: deslizar para os lados.
 3. **Barra de controles** flutuante na parte de baixo, em formato de pílula escura translúcida com borda dourada fina. Some depois de 2,5 s sem mexer o mouse (o cursor também some) e volta ao mexer. Contém:
    - botão Sumário (☰),
@@ -97,17 +98,15 @@ React + Vite + TypeScript + Tailwind, sem backend. Componentes sugeridos: `Prese
 
 - Os 290 slides aparecem na ordem certa, idênticos às imagens do repositório.
 - Nenhum slide é cortado, esticado ou distorcido em nenhum tamanho de tela.
-- Teclado, clique, deslizar, sumário, grade, tela cheia e link direto funcionam.
+- Teclado, passador de slides, clique, deslizar, sumário, grade, tela cheia e link direto funcionam.
+- Todo clique no slide avança exatamente um slide, inclusive cliques rápidos e no lado esquerdo.
 - A troca entre slides vizinhos não deixa tela em branco.
 
 ---
 
 ## Como o Lovable acessa os arquivos
 
-O repositório `juniorfuga/workshopmel` hoje é **privado**. Os links `raw.githubusercontent.com` do prompt só funcionam para quem está logado, então o app gerado pelo Lovable não consegue carregar as imagens. Escolha uma das opções:
-
-1. **Tornar o repositório público** (mais simples): GitHub → Settings → General → Danger Zone → Change visibility → Public. Os links do prompt passam a funcionar como estão.
-2. **Manter privado e copiar os arquivos para o projeto do Lovable**: conecte o projeto do Lovable ao GitHub (ele cria um repositório próprio), copie a pasta `apresentacao/` deste repositório para `public/apresentacao/` daquele repositório e, no prompt, troque o `BASE_URL` por `/apresentacao/`.
+O repositório `juniorfuga/workshopmel` é **público**, então os links `raw.githubusercontent.com` do prompt funcionam como estão. Se um dia ele voltar a ser privado, copie a pasta `apresentacao/` para `public/apresentacao/` do projeto do Lovable e troque o `BASE_URL` por `/apresentacao/`.
 
 ## Referência pronta
 
