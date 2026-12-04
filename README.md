@@ -5,11 +5,13 @@
 A apresentação completa do Treinamento MEL em formato de slides, como no modo apresentação do PowerPoint ou do Canva: **290 slides, 7 módulos e 30 capítulos**.
 
 - **Para ver**: abra `apresentacao/index.html` no navegador. Use as setas do teclado; **F** liga a tela cheia, **G** mostra todos os slides e **S** abre o sumário.
+- **Para apresentar com dois monitores** (projetor/TV + notebook): abra a apresentação, arraste a janela para o projetor e aperte **F** (tela cheia). Depois aperte **P** (ou o botão 🖥): abre no seu monitor a janela do apresentador, com o slide atual, o próximo, as anotações, um cronômetro e o botão de tela preta (**B**). Você controla tudo por ela, com mouse, teclado ou passador de slides, e o projetor acompanha.
 - **Para o Lovable**: o prompt pronto está em [`apresentacao/PROMPT-LOVABLE.md`](apresentacao/PROMPT-LOVABLE.md).
 
 ```
 apresentacao/
   index.html, apresentacao.css, apresentacao.js   Visualizador de slides (HTML/CSS/JS puros)
+  apresentador.html, .css, .js                    Modo apresentador (janela de controle no seu monitor)
   slides/slide-001.webp … slide-290.webp          Slides em 1920×1080, idênticos ao PDF original
   miniaturas/slide-001.webp … slide-290.webp      Miniaturas 480×270 (grade e sumário)
   slides.json                                     Dados: ordem, módulo, capítulo, título e texto de cada slide

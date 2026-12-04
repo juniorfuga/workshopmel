@@ -73,8 +73,8 @@ Os caminhos `imagem` e `miniatura` são relativos ao `BASE_URL`. Carregue o `sli
 6. **Grade de slides** (tecla G): tela cheia com todas as miniaturas em grade responsiva, com o número de cada slide. Carregue as miniaturas sob demanda (lazy loading ou IntersectionObserver). Clicar abre o slide. O slide atual tem borda dourada e a grade já abre rolada até ele. Esc fecha.
 7. **URL com o slide atual**: `#/12` ou `?slide=12`. Recarregar a página ou compartilhar o link abre no mesmo slide.
 8. **Pré-carregamento**: mantenha carregadas as imagens dos 3 slides anteriores e dos 3 seguintes, para a troca ser instantânea.
-9. **Modo apresentador** (tecla P, opcional mas desejável): abre uma janela com o slide atual, o próximo slide em miniatura, o texto do slide (campo `texto`) como anotação e um cronômetro. As duas janelas ficam sincronizadas via `BroadcastChannel`.
-10. **Dica de atalhos** no topo ao abrir, que some depois de 4 s: "← → navegar · F tela cheia · G todos os slides · S sumário".
+9. **Modo apresentador** (tecla P e botão 🖥 na barra de controles): abre em outra janela (`window.open`), para o monitor do apresentador, uma tela com o slide atual grande, o próximo slide em miniatura, o texto do slide (campo `texto`) como anotação, cronômetro (pausar/zerar), relógio e botões Anterior / Próximo / Tela preta. A janela do apresentador controla a da apresentação (projetor) e as duas ficam sempre sincronizadas nos dois sentidos, via `postMessage` entre as janelas e também `BroadcastChannel`. **Tecla B** (ou `.`) deixa a tela do projetor preta e volta. Teclado e passador funcionam nas duas janelas.
+10. **Dica de atalhos** no topo ao abrir, que some depois de 4 s: "← → navegar · F tela cheia · G todos os slides · S sumário · P apresentador".
 
 ## Acessibilidade e SEO
 
@@ -92,7 +92,7 @@ Siga a identidade dos slides: **preto e dourado**.
 
 ## Tecnologia
 
-React + Vite + TypeScript + Tailwind, sem backend. Componentes sugeridos: `Presentation`, `SlideStage`, `ControlsBar`, `TableOfContents`, `SlideGrid`, `PresenterView`. Estado do slide atual num hook `usePresentation` com a navegação e a sincronização com a URL.
+React + Vite + TypeScript + Tailwind, sem backend. Componentes sugeridos: `Presentation`, `SlideStage`, `ControlsBar`, `TableOfContents`, `SlideGrid`, `PresenterView` (rota `/apresentador`). Estado do slide atual num hook `usePresentation` com a navegação e a sincronização com a URL.
 
 ## Critérios de aceite
 
@@ -110,4 +110,4 @@ O repositório `juniorfuga/workshopmel` é **público**, então os links `raw.gi
 
 ## Referência pronta
 
-O arquivo `apresentacao/index.html` deste repositório já é uma versão funcionando de tudo isso (menos o modo apresentador), em HTML, CSS e JavaScript puros. Abra com dois cliques para ver, ou peça ao Lovable para seguir o comportamento desse arquivo.
+O arquivo `apresentacao/index.html` deste repositório já é uma versão funcionando de tudo isso, e o `apresentacao/apresentador.html` é o modo apresentador, em HTML, CSS e JavaScript puros. Abra com dois cliques para ver, ou peça ao Lovable para seguir o comportamento desse arquivo.

@@ -1,0 +1,53 @@
+:root {
+  --dourado: #e3c27a;
+  --dourado-escuro: #b8913f;
+  --fundo: #0b0b0c;
+  --painel: #151517;
+  --texto: #f3efe6;
+  --suave: #9a958b;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--fundo); color: var(--texto); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+body { display: flex; flex-direction: column; overflow: hidden; }
+button, input { font: inherit; }
+
+.topo { display: flex; align-items: center; gap: 16px; padding: 10px 18px; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+.status { font-size: 0.8rem; color: #e07a5f; white-space: nowrap; }
+.status.ok { color: #7fc77f; }
+.local { flex: 1; color: var(--dourado); font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.relogio { font-variant-numeric: tabular-nums; color: var(--suave); }
+
+.area { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(280px, 1fr); gap: 18px; padding: 16px 18px; }
+.atual, .lado { min-height: 0; display: flex; flex-direction: column; gap: 8px; }
+.rotulo { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--suave); }
+.rotulo b { color: var(--texto); }
+
+.quadro { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; overflow: hidden; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5); }
+.atual .quadro { max-height: 100%; width: auto; max-width: 100%; }
+.quadro img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.quadro--prox { border: 1px solid rgba(227, 194, 122, 0.25); }
+.fim { position: absolute; inset: 0; display: none; place-items: center; color: var(--suave); }
+.quadro--prox.acabou img { display: none; }
+.quadro--prox.acabou .fim { display: grid; }
+.preto-aviso { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); background: #b3261e; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; display: none; }
+body.preto .preto-aviso { display: block; }
+body.preto #imgAtual { opacity: 0.35; }
+
+.cronometro { background: var(--painel); border-radius: 8px; padding: 10px 14px; margin: 6px 0; }
+.tempo { font-size: 2.2rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--dourado); }
+.botoes { display: flex; gap: 8px; margin-top: 6px; }
+
+.notas { flex: 1; min-height: 80px; overflow-y: auto; background: var(--painel); border-radius: 8px; padding: 12px 14px; line-height: 1.5; white-space: pre-line; font-size: 1rem; }
+.notas.vazio { color: var(--suave); font-style: italic; }
+
+.rodape { display: flex; justify-content: center; align-items: center; gap: 12px; padding: 12px 18px; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+button { background: rgba(255, 255, 255, 0.06); color: var(--texto); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 8px; padding: 8px 16px; cursor: pointer; }
+button:hover { border-color: var(--dourado); color: var(--dourado); }
+button.principal { background: linear-gradient(90deg, var(--dourado-escuro), var(--dourado)); color: #111; border: 0; font-weight: 700; padding: 10px 28px; }
+button.principal:hover { color: #111; filter: brightness(1.08); }
+body.preto #btnPreto { background: #b3261e; border-color: #b3261e; color: #fff; }
+#campoNum { width: 70px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.12); color: var(--texto); border-radius: 8px; padding: 8px; text-align: center; }
+
+@media (max-width: 800px) {
+  .area { grid-template-columns: 1fr; overflow-y: auto; }
+}

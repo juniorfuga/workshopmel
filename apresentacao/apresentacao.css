@@ -102,3 +102,7 @@ body.ocioso .seta { opacity: 0; pointer-events: none; }
   .seta { opacity: 0.6; width: 40px; height: 72px; font-size: 34px; }
   .ajuda { display: none; }
 }
+
+/* ===== Tela preta (tecla B ou pelo modo apresentador) ===== */
+body.preto .slide img { opacity: 0 !important; }
+body.preto .slide { box-shadow: none; }

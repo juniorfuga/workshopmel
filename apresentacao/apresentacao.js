@@ -37,6 +37,32 @@
     return [m && m.titulo, c && c.titulo].filter(Boolean).join(' · ');
   };
 
+  // ===== Modo apresentador (janela apresentador.html no seu monitor controla esta) =====
+  // postMessage funciona até abrindo o arquivo direto (sem servidor); BroadcastChannel cobre
+  // o caso de as duas janelas terem sido abertas separadamente no mesmo site.
+  let janelaApresentador = null;
+  let preto = false;
+  const canal = 'BroadcastChannel' in window ? new BroadcastChannel('apresentacao-mel') : null;
+  const avisarApresentador = () => {
+    const msg = { mel: true, de: 'apresentacao', tipo: 'estado', slide: atual, preto };
+    try { if (janelaApresentador && !janelaApresentador.closed) janelaApresentador.postMessage(msg, '*'); } catch (e) { /* fechada */ }
+    canal?.postMessage(msg);
+  };
+  const definirPreto = (ativo) => { preto = ativo; document.body.classList.toggle('preto', preto); avisarApresentador(); };
+  const doApresentador = (msg, origem) => {
+    if (!msg || !msg.mel || msg.de !== 'apresentador') return;
+    if (origem) janelaApresentador = origem;
+    if (msg.tipo === 'ir' && typeof msg.slide === 'number') ir(msg.slide);
+    else if (msg.tipo === 'preto') definirPreto(!!msg.ativo);
+    else avisarApresentador(); // 'ola': responde com o slide atual
+  };
+  window.addEventListener('message', (e) => doApresentador(e.data, e.source));
+  canal?.addEventListener('message', (e) => doApresentador(e.data));
+  const abrirApresentador = () => {
+    if (janelaApresentador && !janelaApresentador.closed) { janelaApresentador.focus(); return; }
+    janelaApresentador = window.open(`apresentador.html#${atual + 1}`, 'apresentadorMEL', 'width=1280,height=800');
+  };
+
   // Cada troca ganha um número; só a mais recente chega à tela (cliques rápidos nunca se perdem nem se embaralham)
   let pedido = 0;
 
@@ -71,6 +97,7 @@
     $('anterior').disabled = i === 0;
     $('proximo').disabled = i === total - 1;
     history.replaceState(null, '', `#${i + 1}`);
+    avisarApresentador();
 
     // Pré-carrega os vizinhos para a troca ser imediata
     for (let d = 1; d <= 3; d++) { carregar(i + d); carregar(i - d); }
@@ -141,6 +168,7 @@
     else document.documentElement.requestFullscreen?.();
   };
   $('btnTela').addEventListener('click', telaCheia);
+  $('btnApresentador').addEventListener('click', (e) => { abrirApresentador(); e.currentTarget.blur(); });
 
   // ===== Navegação =====
   // Botões: tiram o foco depois do clique, senão o Espaço/Enter seguinte "aperta" o botão de novo
@@ -182,6 +210,8 @@
       case 'f': case 'F': telaCheia(); break;
       case 'g': case 'G': abrir(gradeEl); break;
       case 's': case 'S': sumarioEl.classList.contains('aberto') ? fecharTudo() : abrir(sumarioEl); break;
+      case 'p': case 'P': abrirApresentador(); break;
+      case 'b': case 'B': case '.': definirPreto(!preto); break;
     }
   });
 

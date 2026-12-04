@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apresentador · Apresentação MEL</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="apresentador.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="status" id="status" title="Ligação com a janela da apresentação">● Procurando a apresentação…</div>
+    <div class="local" id="local"></div>
+    <div class="relogio" id="relogio"></div>
+  </header>
+
+  <main class="area">
+    <section class="atual">
+      <div class="rotulo">Slide atual · <b id="num"></b> / <span id="total"></span></div>
+      <div class="quadro"><img id="imgAtual" alt=""><div class="preto-aviso" id="avisoPreto">TELA PRETA NO PROJETOR (B)</div></div>
+    </section>
+
+    <aside class="lado">
+      <div class="rotulo">Próximo</div>
+      <div class="quadro quadro--prox"><img id="imgProx" alt=""><span id="fim" class="fim">Fim da apresentação</span></div>
+
+      <div class="cronometro">
+        <div class="rotulo">Tempo</div>
+        <div class="tempo" id="tempo">00:00:00</div>
+        <div class="botoes">
+          <button id="btnPlay">⏸ Pausar</button>
+          <button id="btnZerar">↺ Zerar</button>
+        </div>
+      </div>
+
+      <div class="rotulo">Anotações (texto do slide)</div>
+      <div class="notas" id="notas"></div>
+    </aside>
+  </main>
+
+  <footer class="rodape">
+    <button id="btnAnt" aria-label="Slide anterior">‹ Anterior</button>
+    <input id="campoNum" type="number" min="1" aria-label="Ir para o slide">
+    <button id="btnPreto" title="Tela preta no projetor (B)">◼ Tela preta</button>
+    <button id="btnProx" class="principal" aria-label="Próximo slide">Próximo ›</button>
+  </footer>
+
+  <script src="slides.js"></script>
+  <script src="apresentador.js"></script>
+</body>
+</html>
